@@ -1,0 +1,3 @@
+"""
+Hirist scraper module
+"""

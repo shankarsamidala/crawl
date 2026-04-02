@@ -1,0 +1,6470 @@
+{
+  "ug": [
+    {
+      "id": 12,
+      "label": "B.Tech/B.E. - Bachelor of Technology / Engineering",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 25,
+          "label": "Textile Engineering",
+          "status": 0
+        },
+        {
+          "id": 1102,
+          "label": "Rubber And Plastics Technology",
+          "status": 0
+        },
+        {
+          "id": 798,
+          "label": "Robotics and Automation Engineering",
+          "status": 0
+        },
+        {
+          "id": 24,
+          "label": "Production and Industrial Engineering",
+          "status": 0
+        },
+        {
+          "id": 786,
+          "label": "Printing Technology",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Plastics Technology",
+          "status": 0
+        },
+        {
+          "id": 1100,
+          "label": "Pharmaceutical Technology",
+          "status": 0
+        },
+        {
+          "id": 22,
+          "label": "Petroleum Engineering",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Paint and Oil Technology",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Automobile Engineering",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Nuclear Engineering",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Mining Engineering",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Mineral Engineering",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Metallurgical Engineering",
+          "status": 0
+        },
+        {
+          "id": 734,
+          "label": "Medical Electronics",
+          "status": 0
+        },
+        {
+          "id": 724,
+          "label": "Mechatronics",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Mechanical Engineering",
+          "status": 0
+        },
+        {
+          "id": 1104,
+          "label": "Materials Science And Engineering",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Marine Engineering",
+          "status": 0
+        },
+        {
+          "id": 1098,
+          "label": "Manufacturing Engineering",
+          "status": 0
+        },
+        {
+          "id": 1096,
+          "label": "Leather Technology",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Instrumentation and Control Engineering",
+          "status": 0
+        },
+        {
+          "id": 223,
+          "label": "Information Technology",
+          "status": 0
+        },
+        {
+          "id": 684,
+          "label": "Information Science",
+          "status": 0
+        },
+        {
+          "id": 1094,
+          "label": "Geoinformatics",
+          "status": 0
+        },
+        {
+          "id": 1184,
+          "label": "Food Technology",
+          "status": 0
+        },
+        {
+          "id": 1092,
+          "label": "Fashion Technology",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Environmental Engineering",
+          "status": 0
+        },
+        {
+          "id": 610,
+          "label": "Engineering Physics",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Energy and Power Engineering",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Electronics and Telecommunication Engineering",
+          "status": 0
+        },
+        {
+          "id": 604,
+          "label": "Electronics And Instrumentation Engineering",
+          "status": 0
+        },
+        {
+          "id": 600,
+          "label": "Electronics And Computer Engineering",
+          "status": 0
+        },
+        {
+          "id": 594,
+          "label": "Electronics and Communication Engineering (ECE)",
+          "status": 0
+        },
+        {
+          "id": 590,
+          "label": "Electronics",
+          "status": 0
+        },
+        {
+          "id": 221,
+          "label": "Electrical and Electronics Engineering (EEE)",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Electrical",
+          "status": 0
+        },
+        {
+          "id": 574,
+          "label": "Data Science",
+          "status": 0
+        },
+        {
+          "id": 570,
+          "label": "Dairy Technology",
+          "status": 0
+        },
+        {
+          "id": 566,
+          "label": "Cyber Security",
+          "status": 0
+        },
+        {
+          "id": 550,
+          "label": "Computer Science and Engineering (CSE)",
+          "status": 0
+        },
+        {
+          "id": 1090,
+          "label": "Computer Science and Business System",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Civil",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Chemical",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Ceramics",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Biomedical Engineering",
+          "status": 0
+        },
+        {
+          "id": 500,
+          "label": "Bioinformatics",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Bio-Chemistry/Bio-Technology",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Aviation Technology",
+          "status": 0
+        },
+        {
+          "id": 480,
+          "label": "Artificial Intelligence And Machine Learning",
+          "status": 0
+        },
+        {
+          "id": 478,
+          "label": "Artificial Intelligence And Data Science",
+          "status": 0
+        },
+        {
+          "id": 476,
+          "label": "Artificial Intelligence",
+          "status": 0
+        },
+        {
+          "id": 472,
+          "label": "Applied Electronics And Instrumentation",
+          "status": 0
+        },
+        {
+          "id": 1088,
+          "label": "Apparel Technology",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Agricultural Engineering",
+          "status": 0
+        },
+        {
+          "id": 462,
+          "label": "Aerospace Engineering",
+          "status": 0
+        },
+        {
+          "id": 456,
+          "label": "Aeronautical",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "B.Com - Bachelor of Commerce",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 826,
+          "label": "Travel And Tourism",
+          "status": 0
+        },
+        {
+          "id": 307,
+          "label": "Taxation",
+          "status": 0
+        },
+        {
+          "id": 810,
+          "label": "Tally and Accounting Software",
+          "status": 0
+        },
+        {
+          "id": 802,
+          "label": "Science",
+          "status": 0
+        },
+        {
+          "id": 792,
+          "label": "Professional Accounting",
+          "status": 0
+        },
+        {
+          "id": 317,
+          "label": "Marketing",
+          "status": 0
+        },
+        {
+          "id": 716,
+          "label": "Management",
+          "status": 0
+        },
+        {
+          "id": 704,
+          "label": "IT",
+          "status": 0
+        },
+        {
+          "id": 313,
+          "label": "International Business",
+          "status": 0
+        },
+        {
+          "id": 688,
+          "label": "Information System Management",
+          "status": 0
+        },
+        {
+          "id": 674,
+          "label": "HR",
+          "status": 0
+        },
+        {
+          "id": 1154,
+          "label": "Honours",
+          "status": 0
+        },
+        {
+          "id": 299,
+          "label": "General",
+          "status": 0
+        },
+        {
+          "id": 638,
+          "label": "Foreign Trade",
+          "status": 0
+        },
+        {
+          "id": 628,
+          "label": "Financial Markets",
+          "status": 0
+        },
+        {
+          "id": 624,
+          "label": "Finance And Taxation",
+          "status": 0
+        },
+        {
+          "id": 303,
+          "label": "Finance",
+          "status": 0
+        },
+        {
+          "id": 311,
+          "label": "Entrepreneurship",
+          "status": 0
+        },
+        {
+          "id": 1220,
+          "label": "E-Commerce",
+          "status": 0
+        },
+        {
+          "id": 1152,
+          "label": "Digital marketing and Data Mining",
+          "status": 0
+        },
+        {
+          "id": 562,
+          "label": "Cost Accounting and Costing",
+          "status": 0
+        },
+        {
+          "id": 556,
+          "label": "Corporate Secretaryship",
+          "status": 0
+        },
+        {
+          "id": 554,
+          "label": "Cooperation",
+          "status": 0
+        },
+        {
+          "id": 536,
+          "label": "Computer Science",
+          "status": 0
+        },
+        {
+          "id": 524,
+          "label": "Computer Application",
+          "status": 0
+        },
+        {
+          "id": 518,
+          "label": "Commerce With Computer Application",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Commerce",
+          "status": 0
+        },
+        {
+          "id": 1150,
+          "label": "Business Process Services",
+          "status": 0
+        },
+        {
+          "id": 510,
+          "label": "Business Management",
+          "status": 0
+        },
+        {
+          "id": 506,
+          "label": "Business Analytics",
+          "status": 0
+        },
+        {
+          "id": 504,
+          "label": "Business Administration",
+          "status": 0
+        },
+        {
+          "id": 305,
+          "label": "Banking and Insurance",
+          "status": 0
+        },
+        {
+          "id": 490,
+          "label": "Banking And Finance",
+          "status": 0
+        },
+        {
+          "id": 486,
+          "label": "Banking and Bank Management",
+          "status": 0
+        },
+        {
+          "id": 1222,
+          "label": "Auditing",
+          "status": 0
+        },
+        {
+          "id": 1148,
+          "label": "Applied Commerce",
+          "status": 0
+        },
+        {
+          "id": 450,
+          "label": "Accounting And Taxation",
+          "status": 0
+        },
+        {
+          "id": 301,
+          "label": "Accounting",
+          "status": 0
+        },
+        {
+          "id": 444,
+          "label": "Account And Finance",
+          "status": 0
+        },
+        {
+          "id": 1282,
+          "label": "Insurance & Risk Management",
+          "status": 0
+        },
+        {
+          "id": 1326,
+          "label": "Investment Banking",
+          "status": 0
+        },
+        {
+          "id": 1328,
+          "label": "Risk Management",
+          "status": 0
+        },
+        {
+          "id": 1330,
+          "label": "Portfolio and Wealth Management",
+          "status": 0
+        },
+        {
+          "id": 1332,
+          "label": "Managerial Economics",
+          "status": 0
+        },
+        {
+          "id": 1334,
+          "label": "Business Statistics",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "label": "B.Sc - Bachelor of Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 19,
+          "label": "Zoology",
+          "status": 0
+        },
+        {
+          "id": 828,
+          "label": "Visual Communication",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Statistics",
+          "status": 0
+        },
+        {
+          "id": 804,
+          "label": "Science",
+          "status": 0
+        },
+        {
+          "id": 1182,
+          "label": "Rural Development Science",
+          "status": 0
+        },
+        {
+          "id": 796,
+          "label": "Radiology and Medical Imaging",
+          "status": 0
+        },
+        {
+          "id": 1248,
+          "label": "Psychology",
+          "status": 0
+        },
+        {
+          "id": 778,
+          "label": "Physics, Chemistry, Mathematics",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Physics",
+          "status": 0
+        },
+        {
+          "id": 776,
+          "label": "Physician Assistant",
+          "status": 0
+        },
+        {
+          "id": 1168,
+          "label": "Physical Education",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Optometry",
+          "status": 0
+        },
+        {
+          "id": 762,
+          "label": "Nutrition And Dietetics",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Nursing",
+          "status": 0
+        },
+        {
+          "id": 756,
+          "label": "Nautical Science",
+          "status": 0
+        },
+        {
+          "id": 752,
+          "label": "Multimedia And Animation",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Microbiology",
+          "status": 0
+        },
+        {
+          "id": 748,
+          "label": "Medical Laboratory Technology (MLT)",
+          "status": 0
+        },
+        {
+          "id": 732,
+          "label": "Medical",
+          "status": 0
+        },
+        {
+          "id": 1178,
+          "label": "Mathematics And Computer Applications",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Mathematics",
+          "status": 0
+        },
+        {
+          "id": 712,
+          "label": "Life Science",
+          "status": 0
+        },
+        {
+          "id": 696,
+          "label": "Interior Design",
+          "status": 0
+        },
+        {
+          "id": 706,
+          "label": "Information Technology (IT)",
+          "status": 0
+        },
+        {
+          "id": 686,
+          "label": "Information System Management",
+          "status": 0
+        },
+        {
+          "id": 1164,
+          "label": "Information Science",
+          "status": 0
+        },
+        {
+          "id": 1176,
+          "label": "Industrial chemistry",
+          "status": 0
+        },
+        {
+          "id": 22,
+          "label": "Hospitality and Hotel Management",
+          "status": 0
+        },
+        {
+          "id": 1166,
+          "label": "Hospital management",
+          "status": 0
+        },
+        {
+          "id": 668,
+          "label": "Horticulture",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Home Science",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Geology",
+          "status": 0
+        },
+        {
+          "id": 658,
+          "label": "Geography",
+          "status": 0
+        },
+        {
+          "id": 1246,
+          "label": "Genetics",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "General",
+          "status": 0
+        },
+        {
+          "id": 642,
+          "label": "Forestry",
+          "status": 0
+        },
+        {
+          "id": 640,
+          "label": "Forensic Science",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Food Technology",
+          "status": 0
+        },
+        {
+          "id": 634,
+          "label": "Food And Nutrition",
+          "status": 0
+        },
+        {
+          "id": 630,
+          "label": "Fire And Safety",
+          "status": 0
+        },
+        {
+          "id": 614,
+          "label": "Fashion",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Environmental Science",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Electronics",
+          "status": 0
+        },
+        {
+          "id": 588,
+          "label": "Electronic Media",
+          "status": 0
+        },
+        {
+          "id": 572,
+          "label": "Data Science",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Dairy Technology",
+          "status": 0
+        },
+        {
+          "id": 1162,
+          "label": "Cyber Security",
+          "status": 0
+        },
+        {
+          "id": 564,
+          "label": "Costume Design And Fashion",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Chemistry",
+          "status": 0
+        },
+        {
+          "id": 502,
+          "label": "Botany Zoology and Chemistry",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Botany",
+          "status": 0
+        },
+        {
+          "id": 1244,
+          "label": "Biotechnology",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Biology",
+          "status": 0
+        },
+        {
+          "id": 498,
+          "label": "Bioinformatics",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Bio-Chemistry",
+          "status": 0
+        },
+        {
+          "id": 496,
+          "label": "Biochemistry",
+          "status": 0
+        },
+        {
+          "id": 484,
+          "label": "Aviation",
+          "status": 0
+        },
+        {
+          "id": 1156,
+          "label": "Artificial Intelligence and Machine Learning",
+          "status": 0
+        },
+        {
+          "id": 1158,
+          "label": "Artificial Intelligence and Data Science",
+          "status": 0
+        },
+        {
+          "id": 1160,
+          "label": "Artificial Intelligence",
+          "status": 0
+        },
+        {
+          "id": 1174,
+          "label": "Apparel Production Technology",
+          "status": 0
+        },
+        {
+          "id": 1172,
+          "label": "Apparel Manufacturing And Merchandising",
+          "status": 0
+        },
+        {
+          "id": 1170,
+          "label": "Apparel And Fashion Technology",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Anthropology",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Agriculture",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Computer Science and Technology",
+          "status": 0
+        },
+        {
+          "id": 1290,
+          "label": "IT & Data Analytics",
+          "status": 0
+        },
+        {
+          "id": 1344,
+          "label": "Business Economics",
+          "status": 0
+        },
+        {
+          "id": 1346,
+          "label": "Clinical Pathology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "B.A - Bachelor of Arts",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 18,
+          "label": "Vocational Studies",
+          "status": 0
+        },
+        {
+          "id": 824,
+          "label": "Tourism And Travel Management",
+          "status": 0
+        },
+        {
+          "id": 1126,
+          "label": "Telugu",
+          "status": 0
+        },
+        {
+          "id": 812,
+          "label": "Tamil",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Statistics",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Sociology",
+          "status": 0
+        },
+        {
+          "id": 806,
+          "label": "Social Work",
+          "status": 0
+        },
+        {
+          "id": 1192,
+          "label": "Social Sciences (General)",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Sanskrit",
+          "status": 0
+        },
+        {
+          "id": 1130,
+          "label": "Public Service and Civil Services",
+          "status": 0
+        },
+        {
+          "id": 1188,
+          "label": "Public Policy",
+          "status": 0
+        },
+        {
+          "id": 1128,
+          "label": "Public Administration",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Psychology",
+          "status": 0
+        },
+        {
+          "id": 794,
+          "label": "Program",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "PR/Advertising",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Political Science",
+          "status": 0
+        },
+        {
+          "id": 772,
+          "label": "Philosophy",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Pass Course",
+          "status": 0
+        },
+        {
+          "id": 1142,
+          "label": "Music",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Mathematics",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Arts&Humanities",
+          "status": 0
+        },
+        {
+          "id": 720,
+          "label": "Marketing",
+          "status": 0
+        },
+        {
+          "id": 718,
+          "label": "Marathi",
+          "status": 0
+        },
+        {
+          "id": 714,
+          "label": "Literature",
+          "status": 0
+        },
+        {
+          "id": 1194,
+          "label": "Linguistics",
+          "status": 0
+        },
+        {
+          "id": 710,
+          "label": "Kannada",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Journalism and Mass Communication",
+          "status": 0
+        },
+        {
+          "id": 1140,
+          "label": "Indian Culture and Studies",
+          "status": 0
+        },
+        {
+          "id": 1134,
+          "label": "Human Rights",
+          "status": 0
+        },
+        {
+          "id": 1124,
+          "label": "Human Resource Management and Development",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Hotel Management",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "History",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Hindi",
+          "status": 0
+        },
+        {
+          "id": 666,
+          "label": "Gujarati",
+          "status": 0
+        },
+        {
+          "id": 656,
+          "label": "Geography",
+          "status": 0
+        },
+        {
+          "id": 646,
+          "label": "General",
+          "status": 0
+        },
+        {
+          "id": 644,
+          "label": "French",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Fine Arts",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Film",
+          "status": 0
+        },
+        {
+          "id": 616,
+          "label": "Fashion Designing",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "English",
+          "status": 0
+        },
+        {
+          "id": 1190,
+          "label": "Education",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Economics",
+          "status": 0
+        },
+        {
+          "id": 1138,
+          "label": "Defense And Strategic Studies",
+          "status": 0
+        },
+        {
+          "id": 1136,
+          "label": "Criminology And Police Administration",
+          "status": 0
+        },
+        {
+          "id": 558,
+          "label": "Corporate Secretaryship",
+          "status": 0
+        },
+        {
+          "id": 544,
+          "label": "Computer Science",
+          "status": 0
+        },
+        {
+          "id": 526,
+          "label": "Computer Application",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Communication",
+          "status": 0
+        },
+        {
+          "id": 508,
+          "label": "Business Economics",
+          "status": 0
+        },
+        {
+          "id": 492,
+          "label": "Bengali",
+          "status": 0
+        },
+        {
+          "id": 474,
+          "label": "Arabic",
+          "status": 0
+        },
+        {
+          "id": 1324,
+          "label": "Journalism & Mass Communication (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1322,
+          "label": "Telugu (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1320,
+          "label": "Tamil (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1318,
+          "label": "Bengali (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1316,
+          "label": "Hindi (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1314,
+          "label": "Philosophy (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1312,
+          "label": "Geography (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1310,
+          "label": "Psychology (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1308,
+          "label": "Sociology (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1306,
+          "label": "History (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1304,
+          "label": "Economics (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1302,
+          "label": "English (Hons)",
+          "status": 0
+        },
+        {
+          "id": 1300,
+          "label": "Political Science (Hons.)",
+          "status": 0
+        },
+        {
+          "id": 1276,
+          "label": "Media Studies / Digital Media",
+          "status": 0
+        },
+        {
+          "id": 1274,
+          "label": "Rural Development / Rural Studies",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Diploma",
+      "category": "Diploma",
+      "specializations": [
+        {
+          "id": 17,
+          "label": "Vocational Course",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Visual Arts",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Tourism",
+          "status": 0
+        },
+        {
+          "id": 822,
+          "label": "Tool And Die Making",
+          "status": 0
+        },
+        {
+          "id": 820,
+          "label": "Textile Technology",
+          "status": 0
+        },
+        {
+          "id": 818,
+          "label": "Textile Chemistry",
+          "status": 0
+        },
+        {
+          "id": 808,
+          "label": "Staff Nurse",
+          "status": 0
+        },
+        {
+          "id": 800,
+          "label": "Safety Officer",
+          "status": 0
+        },
+        {
+          "id": 788,
+          "label": "Production Engineering",
+          "status": 0
+        },
+        {
+          "id": 784,
+          "label": "Printing Technology",
+          "status": 0
+        },
+        {
+          "id": 782,
+          "label": "Polymer Technology",
+          "status": 0
+        },
+        {
+          "id": 780,
+          "label": "Physiotherapy",
+          "status": 0
+        },
+        {
+          "id": 774,
+          "label": "Photography",
+          "status": 0
+        },
+        {
+          "id": 770,
+          "label": "Pharma",
+          "status": 0
+        },
+        {
+          "id": 764,
+          "label": "Operation Theatre Technology",
+          "status": 0
+        },
+        {
+          "id": 754,
+          "label": "Nautical Science",
+          "status": 0
+        },
+        {
+          "id": 746,
+          "label": "Metallurgy",
+          "status": 0
+        },
+        {
+          "id": 738,
+          "label": "Medical Laboratory Technology (MLT)",
+          "status": 0
+        },
+        {
+          "id": 730,
+          "label": "Medical",
+          "status": 0
+        },
+        {
+          "id": 726,
+          "label": "Mechatronics Engineering",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Mechanical Engineering",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Management",
+          "status": 0
+        },
+        {
+          "id": 708,
+          "label": "ITI",
+          "status": 0
+        },
+        {
+          "id": 702,
+          "label": "IT",
+          "status": 0
+        },
+        {
+          "id": 698,
+          "label": "Interior Design",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Insurance",
+          "status": 0
+        },
+        {
+          "id": 692,
+          "label": "Instrumentation And Control Engineering",
+          "status": 0
+        },
+        {
+          "id": 682,
+          "label": "Industrial Safety",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Hotel Management",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Graphic/ Web Designing",
+          "status": 0
+        },
+        {
+          "id": 652,
+          "label": "General Nursing And Midwifery",
+          "status": 0
+        },
+        {
+          "id": 636,
+          "label": "Food Technology",
+          "status": 0
+        },
+        {
+          "id": 632,
+          "label": "Fire And Safety Engineering",
+          "status": 0
+        },
+        {
+          "id": 620,
+          "label": "Finance",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Fashion Designing/Other Designing",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Export and Import Management",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Engineering",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Electronics and Telecommunication Engineering",
+          "status": 0
+        },
+        {
+          "id": 602,
+          "label": "Electronics And Instrumentation",
+          "status": 0
+        },
+        {
+          "id": 598,
+          "label": "Electronics And Communication Engineering",
+          "status": 0
+        },
+        {
+          "id": 592,
+          "label": "Electronics",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Electrical",
+          "status": 0
+        },
+        {
+          "id": 578,
+          "label": "Digital Marketing",
+          "status": 0
+        },
+        {
+          "id": 576,
+          "label": "Dialysis Technician",
+          "status": 0
+        },
+        {
+          "id": 568,
+          "label": "D Pharma",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Computer Science and Engineering",
+          "status": 0
+        },
+        {
+          "id": 520,
+          "label": "Commercial Practice",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Civil Engineering",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Chemical Engineering",
+          "status": 0
+        },
+        {
+          "id": 482,
+          "label": "Automobile Engineering",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Architecture",
+          "status": 0
+        },
+        {
+          "id": 448,
+          "label": "Accounting",
+          "status": 0
+        },
+        {
+          "id": 1350,
+          "label": "Elementary Education",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "BCA - Bachelor of Computer Applications",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 830,
+          "label": "Web Development",
+          "status": 0
+        },
+        {
+          "id": 269,
+          "label": "Data Science",
+          "status": 0
+        },
+        {
+          "id": 273,
+          "label": "Cybersecurity",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Computer Applications (General)",
+          "status": 0
+        },
+        {
+          "id": 271,
+          "label": "Cloud Computing",
+          "status": 0
+        },
+        {
+          "id": 832,
+          "label": "Artificial Intelligence and Machine Learning",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "label": "MBBS - Bachelor of Medicine and Bachelor of Surgery",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 768,
+          "label": "Pediatrics",
+          "status": 0
+        },
+        {
+          "id": 766,
+          "label": "Pathology",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Medicine",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "label": "B.B.A/ B.M.S - Bachelor of Business Admin / Mgmt Studies",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1214,
+          "label": "Supply Chain Management",
+          "status": 0
+        },
+        {
+          "id": 1146,
+          "label": "Retail Management",
+          "status": 0
+        },
+        {
+          "id": 297,
+          "label": "Operations",
+          "status": 0
+        },
+        {
+          "id": 281,
+          "label": "Marketing",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Management",
+          "status": 0
+        },
+        {
+          "id": 1216,
+          "label": "Logistics Management",
+          "status": 0
+        },
+        {
+          "id": 285,
+          "label": "International Business",
+          "status": 0
+        },
+        {
+          "id": 283,
+          "label": "Human Resource Management",
+          "status": 0
+        },
+        {
+          "id": 291,
+          "label": "Hospitality and Tourism Management",
+          "status": 0
+        },
+        {
+          "id": 1218,
+          "label": "Healthcare Management",
+          "status": 0
+        },
+        {
+          "id": 648,
+          "label": "General",
+          "status": 0
+        },
+        {
+          "id": 626,
+          "label": "Financial Management",
+          "status": 0
+        },
+        {
+          "id": 622,
+          "label": "Finance And Marketing",
+          "status": 0
+        },
+        {
+          "id": 279,
+          "label": "Finance",
+          "status": 0
+        },
+        {
+          "id": 287,
+          "label": "Entrepreneurship",
+          "status": 0
+        },
+        {
+          "id": 528,
+          "label": "Computer Application",
+          "status": 0
+        },
+        {
+          "id": 1144,
+          "label": "Business Applications",
+          "status": 0
+        },
+        {
+          "id": 289,
+          "label": "Business Analytics",
+          "status": 0
+        },
+        {
+          "id": 293,
+          "label": "Banking and Insurance",
+          "status": 0
+        },
+        {
+          "id": 454,
+          "label": "Administration and General Management",
+          "status": 0
+        },
+        {
+          "id": 446,
+          "label": "Accounting",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "label": "BDS - Bachelor of Dental Surgery",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 331,
+          "label": "Prosthodontics",
+          "status": 0
+        },
+        {
+          "id": 329,
+          "label": "Periodontics",
+          "status": 0
+        },
+        {
+          "id": 337,
+          "label": "Pedodontics",
+          "status": 0
+        },
+        {
+          "id": 327,
+          "label": "Orthodontics",
+          "status": 0
+        },
+        {
+          "id": 335,
+          "label": "Oral Surgery",
+          "status": 0
+        },
+        {
+          "id": 333,
+          "label": "Endodontics",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Dentistry",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "label": "B.Pharma - Bachelor of Pharmacy",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 347,
+          "label": "Pharmacology",
+          "status": 0
+        },
+        {
+          "id": 349,
+          "label": "Pharmacognosy",
+          "status": 0
+        },
+        {
+          "id": 345,
+          "label": "Pharmaceutics",
+          "status": 0
+        },
+        {
+          "id": 351,
+          "label": "Pharmaceutical Chemistry",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Pharmaceutical Analysis and Quality Assurance",
+          "status": 0
+        },
+        {
+          "id": 343,
+          "label": "Pharmaceutical",
+          "status": 0
+        },
+        {
+          "id": 1242,
+          "label": "Industrial Pharmacy",
+          "status": 0
+        },
+        {
+          "id": 353,
+          "label": "Clinical Pharmacy",
+          "status": 0
+        },
+        {
+          "id": 341,
+          "label": "Ayurved",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "label": "LLB - Bachelor of Laws",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 814,
+          "label": "Taxation Law",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Law",
+          "status": 0
+        },
+        {
+          "id": 1272,
+          "label": "International Law",
+          "status": 0
+        },
+        {
+          "id": 361,
+          "label": "Intellectual Property Law",
+          "status": 0
+        },
+        {
+          "id": 363,
+          "label": "Human Rights Law",
+          "status": 0
+        },
+        {
+          "id": 1270,
+          "label": "Family Law",
+          "status": 0
+        },
+        {
+          "id": 357,
+          "label": "Criminal Law",
+          "status": 0
+        },
+        {
+          "id": 355,
+          "label": "Corporate Law",
+          "status": 0
+        },
+        {
+          "id": 359,
+          "label": "Constitutional Law",
+          "status": 0
+        },
+        {
+          "id": 1298,
+          "label": "Labour & Industrial Law",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "B.Ed - Bachelor of Education",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1228,
+          "label": "Teaching - Secondary Education",
+          "status": 0
+        },
+        {
+          "id": 441,
+          "label": "Social Science",
+          "status": 0
+        },
+        {
+          "id": 321,
+          "label": "Science",
+          "status": 0
+        },
+        {
+          "id": 816,
+          "label": "Primary and Elementary Education",
+          "status": 0
+        },
+        {
+          "id": 319,
+          "label": "Mathematics",
+          "status": 0
+        },
+        {
+          "id": 323,
+          "label": "Language",
+          "status": 0
+        },
+        {
+          "id": 612,
+          "label": "English",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Education",
+          "status": 0
+        },
+        {
+          "id": 325,
+          "label": "Computer Science",
+          "status": 0
+        },
+        {
+          "id": 1226,
+          "label": "Commerce",
+          "status": 0
+        },
+        {
+          "id": 1336,
+          "label": "Special Education",
+          "status": 0
+        },
+        {
+          "id": 1342,
+          "label": "Physical Education (Health/Fitness/Wellness)",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "B.Arch - Bachelor of Architecture",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 267,
+          "label": "Urban Planning and Design",
+          "status": 0
+        },
+        {
+          "id": 265,
+          "label": "Landscape Architecture",
+          "status": 0
+        },
+        {
+          "id": 263,
+          "label": "Interior Architecture",
+          "status": 0
+        },
+        {
+          "id": 1212,
+          "label": "Heritage Conservation",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Architecture",
+          "status": 0
+        },
+        {
+          "id": 1280,
+          "label": "Sustainable Architecture / Green Building Design",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "label": "BHM - Bachelor of Hotel Management",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 840,
+          "label": "Travel and Tourism Management",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Hotel Management",
+          "status": 0
+        },
+        {
+          "id": 670,
+          "label": "Hospital Management",
+          "status": 0
+        },
+        {
+          "id": 339,
+          "label": "Food and Beverage Service",
+          "status": 0
+        },
+        {
+          "id": 1338,
+          "label": "Event Management",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "label": "ITI Certification",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 233,
+          "label": "Welder",
+          "status": 0
+        },
+        {
+          "id": 237,
+          "label": "Turner",
+          "status": 0
+        },
+        {
+          "id": 239,
+          "label": "Technician",
+          "status": 0
+        },
+        {
+          "id": 247,
+          "label": "Surveyor",
+          "status": 0
+        },
+        {
+          "id": 260,
+          "label": "Stenographer and Secretarial Assistant",
+          "status": 0
+        },
+        {
+          "id": 235,
+          "label": "Plumber",
+          "status": 0
+        },
+        {
+          "id": 231,
+          "label": "Mechanic",
+          "status": 0
+        },
+        {
+          "id": 229,
+          "label": "Machinist",
+          "status": 0
+        },
+        {
+          "id": 256,
+          "label": "Laboratory Assistant (Chemical Plant)",
+          "status": 0
+        },
+        {
+          "id": 253,
+          "label": "Information Technology",
+          "status": 0
+        },
+        {
+          "id": 251,
+          "label": "Information Communication Technology System Maintenance",
+          "status": 0
+        },
+        {
+          "id": 258,
+          "label": "Horticulture",
+          "status": 0
+        },
+        {
+          "id": 227,
+          "label": "Fitter",
+          "status": 0
+        },
+        {
+          "id": 245,
+          "label": "Fashion Design and Technology",
+          "status": 0
+        },
+        {
+          "id": 225,
+          "label": "Electrician",
+          "status": 0
+        },
+        {
+          "id": 249,
+          "label": "Cosmetology",
+          "status": 0
+        },
+        {
+          "id": 241,
+          "label": "Computer Operator and Programming Assistant",
+          "status": 0
+        },
+        {
+          "id": 243,
+          "label": "Civil and Mechanical Draughtsman",
+          "status": 0
+        },
+        {
+          "id": 255,
+          "label": "Attendant Operator (Chemical Plant)",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "label": "Bachelor of Artificial Intelligence",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1086,
+          "label": "Natural Language Processing",
+          "status": 0
+        },
+        {
+          "id": 1082,
+          "label": "Machine Learning",
+          "status": 0
+        },
+        {
+          "id": 1084,
+          "label": "Deep Learning",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "label": "Bachelor of Arts (Honours) (B.A. Hons)",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1210,
+          "label": "Telugu",
+          "status": 0
+        },
+        {
+          "id": 1208,
+          "label": "Tamil",
+          "status": 0
+        },
+        {
+          "id": 1196,
+          "label": "Sociology",
+          "status": 0
+        },
+        {
+          "id": 1198,
+          "label": "Psychology",
+          "status": 0
+        },
+        {
+          "id": 912,
+          "label": "Political Science",
+          "status": 0
+        },
+        {
+          "id": 1202,
+          "label": "Philosophy",
+          "status": 0
+        },
+        {
+          "id": 918,
+          "label": "History",
+          "status": 0
+        },
+        {
+          "id": 1204,
+          "label": "Hindi",
+          "status": 0
+        },
+        {
+          "id": 1200,
+          "label": "Geography",
+          "status": 0
+        },
+        {
+          "id": 914,
+          "label": "English",
+          "status": 0
+        },
+        {
+          "id": 916,
+          "label": "Economics",
+          "status": 0
+        },
+        {
+          "id": 1206,
+          "label": "Bengali",
+          "status": 0
+        },
+        {
+          "id": 1278,
+          "label": "Journalism & Mass Communication",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "label": "Bachelor of Audiology and Speech-Language Pathology",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1250,
+          "label": "Speech-Language Pathology",
+          "status": 0
+        },
+        {
+          "id": 1038,
+          "label": "Audiology",
+          "status": 0
+        },
+        {
+          "id": 1292,
+          "label": "Speech & Hearing Rehabilitation",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "label": "BAMS - Bachelor of Ayurvedic Medicine and Surgery",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 379,
+          "label": "Shalya Tantra",
+          "status": 0
+        },
+        {
+          "id": 381,
+          "label": "Shalakya Tantra",
+          "status": 0
+        },
+        {
+          "id": 838,
+          "label": "Rasashastra and Bhaishajya Kalpana",
+          "status": 0
+        },
+        {
+          "id": 385,
+          "label": "Prasuti Tantra",
+          "status": 0
+        },
+        {
+          "id": 383,
+          "label": "Panchakarma",
+          "status": 0
+        },
+        {
+          "id": 377,
+          "label": "Kayachikitsa",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Ayurveda",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "label": "Bachelor of Commerce in Banking and Finance",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 858,
+          "label": "Risk Management",
+          "status": 0
+        },
+        {
+          "id": 854,
+          "label": "Retail Banking",
+          "status": 0
+        },
+        {
+          "id": 860,
+          "label": "Portfolio and Wealth Management",
+          "status": 0
+        },
+        {
+          "id": 852,
+          "label": "Investment Banking",
+          "status": 0
+        },
+        {
+          "id": 856,
+          "label": "Credit Analysis",
+          "status": 0
+        },
+        {
+          "id": 862,
+          "label": "Accounting and Taxation",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "label": "Bachelor of Commerce in Business Economics",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 872,
+          "label": "Managerial Economics",
+          "status": 0
+        },
+        {
+          "id": 878,
+          "label": "Economic Environment of Business",
+          "status": 0
+        },
+        {
+          "id": 874,
+          "label": "Business Statistics",
+          "status": 0
+        },
+        {
+          "id": 870,
+          "label": "Applied Economics in Commerce",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "label": "B.Des. - Bachelor of Design",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 6,
+          "label": "Textile Design",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Product Design",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Graphic Design",
+          "status": 0
+        },
+        {
+          "id": 1224,
+          "label": "Game Design",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Furniture Design",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Film and Video Communication",
+          "status": 0
+        },
+        {
+          "id": 618,
+          "label": "Fashion Designing",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Exhibition Design",
+          "status": 0
+        },
+        {
+          "id": 522,
+          "label": "Communication Design",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Ceramic & Glass Design",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Animation Film Design",
+          "status": 0
+        },
+        {
+          "id": 1284,
+          "label": "Interaction Design / UI-UX",
+          "status": 0
+        },
+        {
+          "id": 1286,
+          "label": "Interior & Spatial Design",
+          "status": 0
+        },
+        {
+          "id": 1288,
+          "label": "Education (General / Pedagogy)",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "label": "Bachelor of Development Studies",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1078,
+          "label": "Gender and Development",
+          "status": 0
+        },
+        {
+          "id": 1076,
+          "label": "Community Development",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "label": "B.Ed. Special Education - Bachelor of Education in Special Education",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 958,
+          "label": "Visual Impairment",
+          "status": 0
+        },
+        {
+          "id": 1236,
+          "label": "Multiple Disabilities",
+          "status": 0
+        },
+        {
+          "id": 1232,
+          "label": "Learning Disability",
+          "status": 0
+        },
+        {
+          "id": 962,
+          "label": "Intellectual Disability",
+          "status": 0
+        },
+        {
+          "id": 1230,
+          "label": "Hearing Impairment",
+          "status": 0
+        },
+        {
+          "id": 960,
+          "label": "Clinical Teaching",
+          "status": 0
+        },
+        {
+          "id": 1234,
+          "label": "Autism Spectrum Disorders",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "label": "B.El.Ed - Bachelor of Elementary Education",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 401,
+          "label": "Social Science",
+          "status": 0
+        },
+        {
+          "id": 399,
+          "label": "Science",
+          "status": 0
+        },
+        {
+          "id": 1240,
+          "label": "Mathematics",
+          "status": 0
+        },
+        {
+          "id": 1238,
+          "label": "Language",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Elementary Education",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "label": "Bachelor of Environmental Design",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 904,
+          "label": "Urban and Regional Planning",
+          "status": 0
+        },
+        {
+          "id": 900,
+          "label": "Sustainable Architecture and Design",
+          "status": 0
+        },
+        {
+          "id": 902,
+          "label": "Ecological Design",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "label": "Bachelor of Environmental Management",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 896,
+          "label": "Waste and Resource Management",
+          "status": 0
+        },
+        {
+          "id": 894,
+          "label": "Environmental Risk Management",
+          "status": 0
+        },
+        {
+          "id": 898,
+          "label": "Corporate Environmental Strategy",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "label": "Bachelor of Event Management",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1068,
+          "label": "Social Events",
+          "status": 0
+        },
+        {
+          "id": 1072,
+          "label": "Logistics and Operations",
+          "status": 0
+        },
+        {
+          "id": 1070,
+          "label": "Global Marketing",
+          "status": 0
+        },
+        {
+          "id": 1066,
+          "label": "Corporate Events",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "label": "BFA - Bachelor of Fine Arts",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 6,
+          "label": "Visual Communication",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Sculpture",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Printmaking",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Painting",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Art History",
+          "status": 0
+        },
+        {
+          "id": 470,
+          "label": "Applied Art",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "label": "BHMS - Bachelor of Homeopathic Medicine and Surgery",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 389,
+          "label": "Repertory",
+          "status": 0
+        },
+        {
+          "id": 397,
+          "label": "Psychiatry",
+          "status": 0
+        },
+        {
+          "id": 393,
+          "label": "Pharmacy",
+          "status": 0
+        },
+        {
+          "id": 395,
+          "label": "Pediatrics",
+          "status": 0
+        },
+        {
+          "id": 391,
+          "label": "Organon of Medicine",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Homeopathy (General)",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "label": "BHMCT - Bachelor of Hotel Management and Catering Technology",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 423,
+          "label": "Housekeeping",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Hotel Management",
+          "status": 0
+        },
+        {
+          "id": 425,
+          "label": "Hospitality Marketing",
+          "status": 0
+        },
+        {
+          "id": 421,
+          "label": "Front Office Operations",
+          "status": 0
+        },
+        {
+          "id": 419,
+          "label": "Food Production",
+          "status": 0
+        },
+        {
+          "id": 427,
+          "label": "Event Management",
+          "status": 0
+        },
+        {
+          "id": 834,
+          "label": "Bakery and Confectionery",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "label": "Bachelor of International Economics",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 892,
+          "label": "Political Economy of Globalization",
+          "status": 0
+        },
+        {
+          "id": 886,
+          "label": "International Trade and Policy",
+          "status": 0
+        },
+        {
+          "id": 890,
+          "label": "International Business Economics",
+          "status": 0
+        },
+        {
+          "id": 888,
+          "label": "Global Financial Markets",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "label": "Bachelor of Journalism and Mass Communication",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 930,
+          "label": "Media Strategy",
+          "status": 0
+        },
+        {
+          "id": 932,
+          "label": "Public Relations",
+          "status": 0
+        },
+        {
+          "id": 928,
+          "label": "Print Journalism",
+          "status": 0
+        },
+        {
+          "id": 1254,
+          "label": "Digital Journalism",
+          "status": 0
+        },
+        {
+          "id": 1252,
+          "label": "Broadcast Journalism",
+          "status": 0
+        },
+        {
+          "id": 1294,
+          "label": "Advertising & Media Planning",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "label": "Bachelor of Liberal Arts",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 996,
+          "label": "Social Sciences",
+          "status": 0
+        },
+        {
+          "id": 998,
+          "label": "Natural Sciences",
+          "status": 0
+        },
+        {
+          "id": 994,
+          "label": "Humanities",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "label": "Bachelor of Literature",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1112,
+          "label": "Telugu",
+          "status": 0
+        },
+        {
+          "id": 1110,
+          "label": "Tamil",
+          "status": 0
+        },
+        {
+          "id": 1118,
+          "label": "Sanskrit",
+          "status": 0
+        },
+        {
+          "id": 1114,
+          "label": "Marathi",
+          "status": 0
+        },
+        {
+          "id": 1120,
+          "label": "Malyalam",
+          "status": 0
+        },
+        {
+          "id": 1122,
+          "label": "Kannada",
+          "status": 0
+        },
+        {
+          "id": 1106,
+          "label": "Hindi",
+          "status": 0
+        },
+        {
+          "id": 1108,
+          "label": "English",
+          "status": 0
+        },
+        {
+          "id": 1116,
+          "label": "Bengali",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "label": "Bachelor of Music",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1262,
+          "label": "Vocal Performance",
+          "status": 0
+        },
+        {
+          "id": 1004,
+          "label": "Musicology",
+          "status": 0
+        },
+        {
+          "id": 1006,
+          "label": "Music Education",
+          "status": 0
+        },
+        {
+          "id": 1260,
+          "label": "Instrumental Performance",
+          "status": 0
+        },
+        {
+          "id": 1256,
+          "label": "Hindustani Classical Music",
+          "status": 0
+        },
+        {
+          "id": 1002,
+          "label": "Composition",
+          "status": 0
+        },
+        {
+          "id": 1258,
+          "label": "Carnatic Music",
+          "status": 0
+        },
+        {
+          "id": 1340,
+          "label": "Music Therapy",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "label": "Bachelor of Music Therapy",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1050,
+          "label": "Training and Development",
+          "status": 0
+        },
+        {
+          "id": 1048,
+          "label": "Music-Centered Therapy",
+          "status": 0
+        },
+        {
+          "id": 1052,
+          "label": "Diversity and Inclusion",
+          "status": 0
+        },
+        {
+          "id": 1046,
+          "label": "Clinical Music Therapy",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "label": "Bachelor of Naturopathy and Yogic Sciences",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1032,
+          "label": "Yoga Therapy",
+          "status": 0
+        },
+        {
+          "id": 1034,
+          "label": "Naturopathic Nutrition",
+          "status": 0
+        },
+        {
+          "id": 1036,
+          "label": "Acupuncture",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "label": "Bachelor of Occupational Therapy",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 948,
+          "label": "Physical Rehabilitation",
+          "status": 0
+        },
+        {
+          "id": 942,
+          "label": "Pediatric Occupational Therapy",
+          "status": 0
+        },
+        {
+          "id": 946,
+          "label": "Mental Health Occupational Therapy",
+          "status": 0
+        },
+        {
+          "id": 944,
+          "label": "Geriatric Occupational Therapy",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "label": "B.P.Ed - Bachelor of Physical Education",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 415,
+          "label": "Sports Psychology",
+          "status": 0
+        },
+        {
+          "id": 407,
+          "label": "Sports Management",
+          "status": 0
+        },
+        {
+          "id": 409,
+          "label": "Sports Coaching",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Physical Education",
+          "status": 0
+        },
+        {
+          "id": 411,
+          "label": "Kinesiology",
+          "status": 0
+        },
+        {
+          "id": 405,
+          "label": "Health Education",
+          "status": 0
+        },
+        {
+          "id": 403,
+          "label": "Fitness and Wellness",
+          "status": 0
+        },
+        {
+          "id": 413,
+          "label": "Exercise Physiology",
+          "status": 0
+        },
+        {
+          "id": 417,
+          "label": "Adapted Physical Education",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "label": "Bachelor of Physiotherapy",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 940,
+          "label": "Public Policy and Dispute Resolution",
+          "status": 0
+        },
+        {
+          "id": 1264,
+          "label": "Pediatric Physiotherapy",
+          "status": 0
+        },
+        {
+          "id": 934,
+          "label": "Orthopedic Physiotherapy",
+          "status": 0
+        },
+        {
+          "id": 936,
+          "label": "Neurological Physiotherapy",
+          "status": 0
+        },
+        {
+          "id": 938,
+          "label": "Cardiorespiratory Physiotherapy",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "label": "Bachelor of Public Health",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1014,
+          "label": "Health Policy and Management",
+          "status": 0
+        },
+        {
+          "id": 1008,
+          "label": "Epidemiology",
+          "status": 0
+        },
+        {
+          "id": 1012,
+          "label": "Environmental Health Sciences",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "label": "B.Sc. - Bachelor of Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 880,
+          "label": "Quantitative Economics",
+          "status": 0
+        },
+        {
+          "id": 884,
+          "label": "International Business and Trade",
+          "status": 0
+        },
+        {
+          "id": 882,
+          "label": "Applied Microeconomics",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "label": "BS - Bachelor of Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 992,
+          "label": "Mathematics",
+          "status": 0
+        },
+        {
+          "id": 988,
+          "label": "Computer Science",
+          "status": 0
+        },
+        {
+          "id": 990,
+          "label": "Clinical Pathology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "label": "Bachelor of Social Innovation",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 906,
+          "label": "Social Innovation",
+          "status": 0
+        },
+        {
+          "id": 908,
+          "label": "Entrepreneurship",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "label": "Bachelor of Social Work",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 920,
+          "label": "Multimedia Journalism",
+          "status": 0
+        },
+        {
+          "id": 924,
+          "label": "Medical Social Work",
+          "status": 0
+        },
+        {
+          "id": 922,
+          "label": "Community Development",
+          "status": 0
+        },
+        {
+          "id": 926,
+          "label": "Child and Family Welfare",
+          "status": 0
+        },
+        {
+          "id": 1348,
+          "label": "Social Innovation",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "label": "Bachelor of Tourism Studies in Cultural Heritage and Eco-Tourism",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 868,
+          "label": "History",
+          "status": 0
+        },
+        {
+          "id": 864,
+          "label": "Cultural Tours",
+          "status": 0
+        },
+        {
+          "id": 866,
+          "label": "Archaeological Tourism",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "label": "BUMS - Bachelor of Unani Medicine and Surgery",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Unani Medicine",
+          "status": 0
+        },
+        {
+          "id": 429,
+          "label": "General",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "label": "Bachelor of Urban Planning",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1016,
+          "label": "Urban Design",
+          "status": 0
+        },
+        {
+          "id": 1022,
+          "label": "Housing and Community Development",
+          "status": 0
+        },
+        {
+          "id": 1020,
+          "label": "Foreign Exchange Management",
+          "status": 0
+        },
+        {
+          "id": 1018,
+          "label": "Environmental Planning",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "label": "Bachelor of Veterinary Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 956,
+          "label": "Poultry Science",
+          "status": 0
+        },
+        {
+          "id": 952,
+          "label": "Livestock Practice",
+          "status": 0
+        },
+        {
+          "id": 954,
+          "label": "Equine Practice",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "label": "BVSC - Bachelor of Veterinary Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 842,
+          "label": "Veterinary Surgery and Radiology",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Veterinary Science",
+          "status": 0
+        },
+        {
+          "id": 369,
+          "label": "Veterinary Pathology",
+          "status": 0
+        },
+        {
+          "id": 371,
+          "label": "Public Health",
+          "status": 0
+        },
+        {
+          "id": 373,
+          "label": "Microbiology",
+          "status": 0
+        },
+        {
+          "id": 1268,
+          "label": "Livestock Practice",
+          "status": 0
+        },
+        {
+          "id": 367,
+          "label": "Livestock Management",
+          "status": 0
+        },
+        {
+          "id": 1266,
+          "label": "Equine Practice",
+          "status": 0
+        },
+        {
+          "id": 365,
+          "label": "Animal Nutrition",
+          "status": 0
+        },
+        {
+          "id": 1296,
+          "label": "Poultry Science / Poultry Production",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "label": "Bachelor of Vocational Studies",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1028,
+          "label": "Tourism and Hospitality Management",
+          "status": 0
+        },
+        {
+          "id": 1026,
+          "label": "Software Development",
+          "status": 0
+        },
+        {
+          "id": 1024,
+          "label": "Retail Management",
+          "status": 0
+        },
+        {
+          "id": 1186,
+          "label": "Banking and Financial services",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "label": "Certified Financial Planner",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1064,
+          "label": "Risk Management and Insurance",
+          "status": 0
+        },
+        {
+          "id": 1062,
+          "label": "Investment Planning",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "label": "Company Secretary",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1058,
+          "label": "Secretarial Audit",
+          "status": 0
+        },
+        {
+          "id": 1056,
+          "label": "Financial Management",
+          "status": 0
+        },
+        {
+          "id": 1054,
+          "label": "Corporate Law and Governance",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "label": "Diploma in Elementary Education",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 974,
+          "label": "Elementary Education",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "label": "Junior Basic Training",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 982,
+          "label": "Virology",
+          "status": 0
+        },
+        {
+          "id": 986,
+          "label": "Parasitology",
+          "status": 0
+        },
+        {
+          "id": 984,
+          "label": "Mycology",
+          "status": 0
+        },
+        {
+          "id": 980,
+          "label": "Bacteriology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "label": "Nursery Teacher Training",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 964,
+          "label": "Nursery Teacher Training",
+          "status": 0
+        }
+      ]
+    }
+  ],
+  "pg": [
+    {
+      "id": 13,
+      "label": "MBA/PGDM",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Advertising/Mass Communication",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Finance",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Hospitality Management",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "HR/Industrial Relations",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Information Technology",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "International Business",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Marketing",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Operations",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Systems",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "label": "M.Tech",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Agriculture",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Automobile",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Aviation",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Bio-Chemistry/Bio-Technology",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Biomedical",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Ceramics",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Chemical",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Civil",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Computers",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Electrical",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Electronics/Telecommunication",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Energy",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Environmental",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Instrumentation",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Marine",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Mechanical",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Metallurgy",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Mineral",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Mining",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Nuclear",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Paint/Oil",
+          "status": 0
+        },
+        {
+          "id": 22,
+          "label": "Petroleum",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Plastics",
+          "status": 0
+        },
+        {
+          "id": 24,
+          "label": "Production/Industrial",
+          "status": 0
+        },
+        {
+          "id": 25,
+          "label": "Textile",
+          "status": 0
+        },
+        {
+          "id": 576,
+          "label": "Artificial Intelligence and Machine Learning",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "label": "MS/M.Sc(Science)",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 26,
+          "label": "Aerospace & Mechanical Engineering",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Agriculture",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Anthropology",
+          "status": 0
+        },
+        {
+          "id": 25,
+          "label": "Astronautical Engineering",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Bio-Chemistry",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Biology",
+          "status": 0
+        },
+        {
+          "id": 22,
+          "label": "Biotechnology",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Botany",
+          "status": 0
+        },
+        {
+          "id": 27,
+          "label": "Chemical Engineering & Materials Science",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Chemistry",
+          "status": 0
+        },
+        {
+          "id": 28,
+          "label": "Civil & Environmental Engineering",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Computers",
+          "status": 0
+        },
+        {
+          "id": 32,
+          "label": "Cyber Security Engineering",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Dairy Technology",
+          "status": 0
+        },
+        {
+          "id": 33,
+          "label": "Data Informatics",
+          "status": 0
+        },
+        {
+          "id": 29,
+          "label": "Electrical Engineering",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Electronics",
+          "status": 0
+        },
+        {
+          "id": 37,
+          "label": "Electronics & Embedded Technology",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Environmental science",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Food Technology",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Geology",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Home science",
+          "status": 0
+        },
+        {
+          "id": 39,
+          "label": "Hospitality Administration",
+          "status": 0
+        },
+        {
+          "id": 30,
+          "label": "Industrial & Systems Engineering",
+          "status": 0
+        },
+        {
+          "id": 36,
+          "label": "Marine Engineering",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Maths",
+          "status": 0
+        },
+        {
+          "id": 35,
+          "label": "Mechanical Engineering",
+          "status": 0
+        },
+        {
+          "id": 38,
+          "label": "Mechatronics",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Microbiology",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Nursing",
+          "status": 0
+        },
+        {
+          "id": 24,
+          "label": "Optometry",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Organic Chemistry",
+          "status": 0
+        },
+        {
+          "id": 31,
+          "label": "Petroleum Engineering",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Physics",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Statistics",
+          "status": 0
+        },
+        {
+          "id": 34,
+          "label": "Systems Architecting and Engineering",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Veterinary Science",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Zoology",
+          "status": 0
+        },
+        {
+          "id": 352,
+          "label": "Food",
+          "status": 0
+        },
+        {
+          "id": 580,
+          "label": "Digital Forensics and Information Security",
+          "status": 0
+        },
+        {
+          "id": 582,
+          "label": "Forensic Science",
+          "status": 0
+        },
+        {
+          "id": 586,
+          "label": "Cyber Security",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "label": "MCA",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Computers",
+          "status": 0
+        },
+        {
+          "id": 578,
+          "label": "Artificial Intelligence and Machine Learning",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "label": "M.Com",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Commerce",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "label": "PG Diploma",
+      "category": "Diploma",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Chemical",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Civil",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Computers",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Electrical",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Electronics",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Mechanical",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "M.A",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Anthropology",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Arts & Humanities",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Communication",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Economics",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "English",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Film",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Fine Arts",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Hindi",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "History",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Journalism",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Maths",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Political Science",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "PR/ Advertising",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Psychology",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Sanskrit",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Sociology",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Statistics",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "label": "CA",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "CA",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "First Attempt",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Pursuing",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Second Attempt",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "CS",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "CS",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "label": "DM",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 16,
+          "label": "Cardiac -Anaes.",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Cardiology",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Child & Adolescent Psychiatry",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Clinical Haematology",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Clinical Immunology",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Clinical Pharmacology",
+          "status": 0
+        },
+        {
+          "id": 35,
+          "label": "Critical Care Medicine",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Endocrinology",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Gastroenterology",
+          "status": 0
+        },
+        {
+          "id": 31,
+          "label": "Geriatric Mental Health",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Haematology Pathology",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Hepatology",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Immunology",
+          "status": 0
+        },
+        {
+          "id": 33,
+          "label": "Infectious Diseases",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Medical Genetics",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Neonatology",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Nephrology",
+          "status": 0
+        },
+        {
+          "id": 25,
+          "label": "Neuro Anaesthesia",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Neuro Radiology",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Neurology",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Oncology",
+          "status": 0
+        },
+        {
+          "id": 34,
+          "label": "Organ Transplant Anaesthesia & Critical Care",
+          "status": 0
+        },
+        {
+          "id": 24,
+          "label": "Pediatric Anaesthesia",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Pediatric Cardiology",
+          "status": 0
+        },
+        {
+          "id": 22,
+          "label": "Pediatric Gastroenterology",
+          "status": 0
+        },
+        {
+          "id": 32,
+          "label": "Pediatric Hepatology",
+          "status": 0
+        },
+        {
+          "id": 26,
+          "label": "Pediatric Nephrology",
+          "status": 0
+        },
+        {
+          "id": 30,
+          "label": "Pediatric Oncology",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Pulmonary Med. & Critical Care Med.",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Pulmonary Medicine",
+          "status": 0
+        },
+        {
+          "id": 27,
+          "label": "Reproductive Medicine",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Rheumatology",
+          "status": 0
+        },
+        {
+          "id": 29,
+          "label": "Virology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "ICWA (CMA)",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "ICWA (CMA)",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Integrated PG",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Journalism / Mass Communication",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Management",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "PR/ Advertising",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Tourism",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "label": "LLM",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Law",
+          "status": 0
+        },
+        {
+          "id": 584,
+          "label": "Cyber Law and Cyber Crime Investigation",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "M.Arch",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Architecture",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "label": "M.Ch",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 9,
+          "label": "Burns & Plastic Surgery",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Cardio Thoracic and Vascular Surgery",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Cardio Thoracic Surgery",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Endocrine Surgery",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Gynaecological Oncology",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Hand & Micro Surgery",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Hand Surgery",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Hepato Pancreato Biliary Surgery",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Neuro Surgery",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Oncology",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Pediatric Cardio-Thoracic Vascular Surgery",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Pediatric Surgery",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Plastic & Reconstructive Surgery",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Plastic Surgery",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Surgical Gastroenterology/G.I. Surgery",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Surgical Oncology",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Thoracic Surgery",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Urology",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Urology/Genito -Urinary Surgery",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Vascular Surgery",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "label": "M.Des.",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 2,
+          "label": "Animation Film Design",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Apparel Design",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Ceramic & Glass Design",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Design For Retail Experience",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Digital Game Design",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Film and Video Communication",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Furniture Design",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Graphic Design",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Information Design",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Interaction Design",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Lifestyle Accessory Design",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "New Media Design",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Photography Design",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Product Design",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Strategic Design Management",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Textile Design",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Toy & Game Design",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Transportation & Automobile Design",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Universal Design",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "label": "M.Ed",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Education",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "label": "M.Pharma",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Pharmacy",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "label": "MCM",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Computers and Management",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "label": "MDS",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 2,
+          "label": "Dentistry",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Medical-MS/MD",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 46,
+          "label": "Anaesthesiology",
+          "status": 0
+        },
+        {
+          "id": 47,
+          "label": "Anatomy",
+          "status": 0
+        },
+        {
+          "id": 28,
+          "label": "Aviation Medicine/Aerospace Medicine",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Ayurveda",
+          "status": 0
+        },
+        {
+          "id": 64,
+          "label": "Bio-Chemistry",
+          "status": 0
+        },
+        {
+          "id": 66,
+          "label": "Bio-Physics",
+          "status": 0
+        },
+        {
+          "id": 34,
+          "label": "Blood Banking & Immuno. Haem./Imm. Haem. & Blood Trans.",
+          "status": 0
+        },
+        {
+          "id": 1,
+          "label": "Cardiology",
+          "status": 0
+        },
+        {
+          "id": 38,
+          "label": "CCM",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Dermatology",
+          "status": 0
+        },
+        {
+          "id": 44,
+          "label": "Emergency Medicine",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "ENT",
+          "status": 0
+        },
+        {
+          "id": 48,
+          "label": "Forensic Medicine/Forensic Medicine & Toxicology",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "General Practitioner",
+          "status": 0
+        },
+        {
+          "id": 68,
+          "label": "General Surgery",
+          "status": 0
+        },
+        {
+          "id": 50,
+          "label": "Geriatrics",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Gyneocology",
+          "status": 0
+        },
+        {
+          "id": 52,
+          "label": "Health Administration",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Hepatology",
+          "status": 0
+        },
+        {
+          "id": 51,
+          "label": "Hospital Administration",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Immunology",
+          "status": 0
+        },
+        {
+          "id": 53,
+          "label": "Lab Medicine",
+          "status": 0
+        },
+        {
+          "id": 36,
+          "label": "Maternity & Child Health",
+          "status": 0
+        },
+        {
+          "id": 31,
+          "label": "Medical Genetics",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Microbiology",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Neonatal",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Nephrology",
+          "status": 0
+        },
+        {
+          "id": 69,
+          "label": "Neuro Surgery",
+          "status": 0
+        },
+        {
+          "id": 54,
+          "label": "Nuclear Medicine",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Obstretrics",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Oncology",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Opthalmology",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Orthopaedic",
+          "status": 0
+        },
+        {
+          "id": 39,
+          "label": "P.S.M",
+          "status": 0
+        },
+        {
+          "id": 32,
+          "label": "Palliative Medicine",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Pathology",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Pediatrics",
+          "status": 0
+        },
+        {
+          "id": 58,
+          "label": "Pharmacology",
+          "status": 0
+        },
+        {
+          "id": 60,
+          "label": "Physical Medicine & Rehabilitation",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Psychiatry",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Psychology",
+          "status": 0
+        },
+        {
+          "id": 33,
+          "label": "Public Health (Epidemiology)",
+          "status": 0
+        },
+        {
+          "id": 37,
+          "label": "Pulmonary Medicine",
+          "status": 0
+        },
+        {
+          "id": 45,
+          "label": "R&D",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Radiology",
+          "status": 0
+        },
+        {
+          "id": 61,
+          "label": "Radiotherapy",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Rheumatology",
+          "status": 0
+        },
+        {
+          "id": 62,
+          "label": "Social & Preventive Medicine / Community Medicine",
+          "status": 0
+        },
+        {
+          "id": 25,
+          "label": "Sports Medicine",
+          "status": 0
+        },
+        {
+          "id": 24,
+          "label": "Thoracic Medicine",
+          "status": 0
+        },
+        {
+          "id": 70,
+          "label": "Traumatology and Surgery",
+          "status": 0
+        },
+        {
+          "id": 35,
+          "label": "Tropical Medicine",
+          "status": 0
+        },
+        {
+          "id": 29,
+          "label": "Tuberculosis & Respiratory Diseases / Pulmonary Medicine",
+          "status": 0
+        },
+        {
+          "id": 65,
+          "label": "Unani",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Urology",
+          "status": 0
+        },
+        {
+          "id": 63,
+          "label": "Venereology",
+          "status": 0
+        },
+        {
+          "id": 588,
+          "label": "Internal Medicine",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "label": "MFA",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 3,
+          "label": "Printmaking",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Sculpture",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Visual Communication",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "label": "MVSC",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Veterinary Science",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "label": "Master of Science in International Business",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 538,
+          "label": "Global Management",
+          "status": 0
+        },
+        {
+          "id": 540,
+          "label": "International Retail Management",
+          "status": 0
+        },
+        {
+          "id": 542,
+          "label": "International Economics",
+          "status": 0
+        },
+        {
+          "id": 544,
+          "label": "International Marketing Management",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "label": "Post Graduate Diploma in Marketing Management",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 478,
+          "label": "B2B Marketing",
+          "status": 0
+        },
+        {
+          "id": 480,
+          "label": "Services Marketing",
+          "status": 0
+        },
+        {
+          "id": 482,
+          "label": "Rural Marketing",
+          "status": 0
+        },
+        {
+          "id": 484,
+          "label": "Marketing Research",
+          "status": 0
+        },
+        {
+          "id": 486,
+          "label": "Customer Experience Management",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "label": "Master of Science in Marketing",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 488,
+          "label": "Marketing Intelligence",
+          "status": 0
+        },
+        {
+          "id": 490,
+          "label": "Customer Relationship Management",
+          "status": 0
+        },
+        {
+          "id": 492,
+          "label": "Global Marketing",
+          "status": 0
+        },
+        {
+          "id": 494,
+          "label": "Sports and Entertainment Marketing",
+          "status": 0
+        },
+        {
+          "id": 496,
+          "label": "Marketing Sustainability",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "label": "Master of Science in Medical Laboratory Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 498,
+          "label": "Clinical Chemistry",
+          "status": 0
+        },
+        {
+          "id": 500,
+          "label": "Molecular Diagnostics",
+          "status": 0
+        },
+        {
+          "id": 502,
+          "label": "Histopathology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "label": "Master of Science in Medical Microbiology",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 504,
+          "label": "Bacteriology",
+          "status": 0
+        },
+        {
+          "id": 506,
+          "label": "Virology",
+          "status": 0
+        },
+        {
+          "id": 508,
+          "label": "Mycology",
+          "status": 0
+        },
+        {
+          "id": 510,
+          "label": "Parasitology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "label": "Master of Science in Biomedical Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 512,
+          "label": "Medical Microbiology",
+          "status": 0
+        },
+        {
+          "id": 514,
+          "label": "Clinical Pathology",
+          "status": 0
+        },
+        {
+          "id": 516,
+          "label": "Molecular Biology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "label": "Master of Journalism and Mass Communication",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 518,
+          "label": "Multimedia Journalism",
+          "status": 0
+        },
+        {
+          "id": 520,
+          "label": "Film Studies",
+          "status": 0
+        },
+        {
+          "id": 522,
+          "label": "Podcasting",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "label": "Master of Arts in Mass Communication",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 524,
+          "label": "Digital Journalism",
+          "status": 0
+        },
+        {
+          "id": 526,
+          "label": "Public Interest Communication",
+          "status": 0
+        },
+        {
+          "id": 528,
+          "label": "Global Strategic Communication",
+          "status": 0
+        },
+        {
+          "id": 530,
+          "label": "Social Media",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "label": "Post Graduate Diploma in Mass Communication",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 532,
+          "label": "Radio and TV Production",
+          "status": 0
+        },
+        {
+          "id": 534,
+          "label": "Digital Content Creation",
+          "status": 0
+        },
+        {
+          "id": 536,
+          "label": "Anchoring and Script Writing",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "label": "Post Graduate Diploma in International Business",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 546,
+          "label": "Export-Import Management",
+          "status": 0
+        },
+        {
+          "id": 548,
+          "label": "International Logistics",
+          "status": 0
+        },
+        {
+          "id": 550,
+          "label": "Foreign Exchange Management",
+          "status": 0
+        },
+        {
+          "id": 552,
+          "label": "Global Business Negotiation",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "label": "Master of Business Administration in International Business",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 554,
+          "label": "International Strategy",
+          "status": 0
+        },
+        {
+          "id": 556,
+          "label": "Global Operations",
+          "status": 0
+        },
+        {
+          "id": 558,
+          "label": "International HRM",
+          "status": 0
+        },
+        {
+          "id": 560,
+          "label": "Global Risk Management",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "label": "Master in IT Management",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 562,
+          "label": "IT Strategy",
+          "status": 0
+        },
+        {
+          "id": 564,
+          "label": "Technology Leadership",
+          "status": 0
+        },
+        {
+          "id": 566,
+          "label": "Emerging Technologies",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "label": "Post Graduate Diploma in Information Technology",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 568,
+          "label": "Software Development",
+          "status": 0
+        },
+        {
+          "id": 570,
+          "label": "Networking",
+          "status": 0
+        },
+        {
+          "id": 572,
+          "label": "Cybersecurity",
+          "status": 0
+        },
+        {
+          "id": 574,
+          "label": "Cloud Infrastructure",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "label": "Master of Social Work",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 590,
+          "label": "Child, Youth, and Family Welfare",
+          "status": 0
+        },
+        {
+          "id": 592,
+          "label": "Gerontology/Aging Social Work",
+          "status": 0
+        },
+        {
+          "id": 594,
+          "label": "Community and Social Systems",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "label": "Master of Science in Nursing and Master of Business Administration",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 472,
+          "label": "Healthcare Management",
+          "status": 0
+        },
+        {
+          "id": 474,
+          "label": "Strategic Planning",
+          "status": 0
+        },
+        {
+          "id": 476,
+          "label": "Nursing Leadership",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "label": "Post Graduate Diploma in Nursing Education",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 466,
+          "label": "Curriculum Design",
+          "status": 0
+        },
+        {
+          "id": 468,
+          "label": "Clinical Teaching",
+          "status": 0
+        },
+        {
+          "id": 470,
+          "label": "Assessment Strategies",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "label": "Master of Public Administration",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 458,
+          "label": "Public Finance",
+          "status": 0
+        },
+        {
+          "id": 460,
+          "label": "Administrative Law",
+          "status": 0
+        },
+        {
+          "id": 462,
+          "label": "Leadership in Public Service",
+          "status": 0
+        },
+        {
+          "id": 464,
+          "label": "Policy Implementation",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "label": "Master of Political Science",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 450,
+          "label": "Comparative Politics",
+          "status": 0
+        },
+        {
+          "id": 452,
+          "label": "International Relations",
+          "status": 0
+        },
+        {
+          "id": 454,
+          "label": "Political Theory",
+          "status": 0
+        },
+        {
+          "id": 456,
+          "label": "Public Administration",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "label": "Master of Public Policy",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 442,
+          "label": "State and Local Policy",
+          "status": 0
+        },
+        {
+          "id": 444,
+          "label": "Health Policy",
+          "status": 0
+        },
+        {
+          "id": 446,
+          "label": "Urban Planning",
+          "status": 0
+        },
+        {
+          "id": 448,
+          "label": "Public Policy and Dispute Resolution",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "label": "Master of Arts in Media and Communication",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 436,
+          "label": "Strategic Communication",
+          "status": 0
+        },
+        {
+          "id": 438,
+          "label": "Social Media Strategy",
+          "status": 0
+        },
+        {
+          "id": 440,
+          "label": "Media Psychology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "label": "Post Graduate Diploma in Journalism and Mass Communication",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 430,
+          "label": "News Writing and Editing",
+          "status": 0
+        },
+        {
+          "id": 432,
+          "label": "Media Laws",
+          "status": 0
+        },
+        {
+          "id": 434,
+          "label": "Public Relations",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "label": "Master of Arts in Journalism and Mass Communication",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 422,
+          "label": "Multimedia Journalism",
+          "status": 0
+        },
+        {
+          "id": 424,
+          "label": "Film Studies",
+          "status": 0
+        },
+        {
+          "id": 426,
+          "label": "Media Ethics",
+          "status": 0
+        },
+        {
+          "id": 428,
+          "label": "Investigative Journalism",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "label": "Master of Science in Human Resource Management",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 416,
+          "label": "HR Metrics and Analytics",
+          "status": 0
+        },
+        {
+          "id": 418,
+          "label": "Human Capital Strategy",
+          "status": 0
+        },
+        {
+          "id": 420,
+          "label": "Organizational Leadership",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "label": "Master of Human Resource Development",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 408,
+          "label": "Human Behaviour",
+          "status": 0
+        },
+        {
+          "id": 410,
+          "label": "Performance Appraisal",
+          "status": 0
+        },
+        {
+          "id": 412,
+          "label": "Training and Development",
+          "status": 0
+        },
+        {
+          "id": 414,
+          "label": "Diversity and Inclusion",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "label": "Master of Human Resources and Industrial Relation",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 400,
+          "label": "Labor Economics",
+          "status": 0
+        },
+        {
+          "id": 402,
+          "label": "Employment Law",
+          "status": 0
+        },
+        {
+          "id": 404,
+          "label": "Organizational Behavior",
+          "status": 0
+        },
+        {
+          "id": 406,
+          "label": "Industrial Relations",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "label": "Diplomate National Board (DNB) Diploma",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 376,
+          "label": "Anesthesiology",
+          "status": 0
+        },
+        {
+          "id": 378,
+          "label": "General Surgery",
+          "status": 0
+        },
+        {
+          "id": 380,
+          "label": "Pediatrics",
+          "status": 0
+        },
+        {
+          "id": 382,
+          "label": "Obstetrics and Gynecology",
+          "status": 0
+        },
+        {
+          "id": 384,
+          "label": "Family Medicine",
+          "status": 0
+        },
+        {
+          "id": 386,
+          "label": "Ophthalmology",
+          "status": 0
+        },
+        {
+          "id": 388,
+          "label": "Otorhinolaryngology (ENT)",
+          "status": 0
+        },
+        {
+          "id": 390,
+          "label": "Medical Radio-Diagnosis",
+          "status": 0
+        },
+        {
+          "id": 392,
+          "label": "Tuberculosis and ChestDisease",
+          "status": 0
+        },
+        {
+          "id": 394,
+          "label": "Emergency Medicine",
+          "status": 0
+        },
+        {
+          "id": 596,
+          "label": "Medical Radiology and Electrology",
+          "status": 0
+        },
+        {
+          "id": 598,
+          "label": "Clinical Pathology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "label": "Diplomate of National Board (DNB)",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 362,
+          "label": "General Medicine",
+          "status": 0
+        },
+        {
+          "id": 364,
+          "label": "General Surgery",
+          "status": 0
+        },
+        {
+          "id": 366,
+          "label": "Pediatrics",
+          "status": 0
+        },
+        {
+          "id": 368,
+          "label": "Obstetrics and Gynecology",
+          "status": 0
+        },
+        {
+          "id": 370,
+          "label": "Cardiology",
+          "status": 0
+        },
+        {
+          "id": 372,
+          "label": "Neurology",
+          "status": 0
+        },
+        {
+          "id": 374,
+          "label": "Surgical Oncology",
+          "status": 0
+        },
+        {
+          "id": 396,
+          "label": "Anaesthesia",
+          "status": 0
+        },
+        {
+          "id": 398,
+          "label": "Orthopedics",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "label": "DM (Doctor of Medicine) Fellowship",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 354,
+          "label": "Diabetes Mellitus",
+          "status": 0
+        },
+        {
+          "id": 356,
+          "label": "Interventional Radiology",
+          "status": 0
+        },
+        {
+          "id": 358,
+          "label": "Cardiovascular Imaging and Vascular Interventions",
+          "status": 0
+        },
+        {
+          "id": 360,
+          "label": "Neuroimaging and Interventional Neuroradiology",
+          "status": 0
+        }
+      ]
+    }
+  ],
+  "ppg": [
+    {
+      "id": 1,
+      "label": "Ph.D/Doctorate",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Advertising/Mass Communication",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Agriculture",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Anthropology",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Architecture",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Arts & Humanities",
+          "status": 0
+        },
+        {
+          "id": 92,
+          "label": "Astrophysics",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Automobile",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Aviation",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Bio-Chemistry/Bio-Technology",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Biomedical",
+          "status": 0
+        },
+        {
+          "id": 93,
+          "label": "Biophysics",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Biotechnology",
+          "status": 0
+        },
+        {
+          "id": 87,
+          "label": "Botany",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Ceramics",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Chemical",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Chemistry",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Civil",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Commerce",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Communication",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Computers",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Dairy Technology",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Dermatology",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Economics",
+          "status": 0
+        },
+        {
+          "id": 85,
+          "label": "Education",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Electrical",
+          "status": 0
+        },
+        {
+          "id": 22,
+          "label": "Electronics/Telecommunication",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Energy",
+          "status": 0
+        },
+        {
+          "id": 24,
+          "label": "ENT",
+          "status": 0
+        },
+        {
+          "id": 25,
+          "label": "Environmental",
+          "status": 0
+        },
+        {
+          "id": 26,
+          "label": "Fashion Designing/Other Designing",
+          "status": 0
+        },
+        {
+          "id": 27,
+          "label": "Film",
+          "status": 0
+        },
+        {
+          "id": 28,
+          "label": "Finance",
+          "status": 0
+        },
+        {
+          "id": 29,
+          "label": "Fine Arts",
+          "status": 0
+        },
+        {
+          "id": 30,
+          "label": "Food Technology",
+          "status": 0
+        },
+        {
+          "id": 91,
+          "label": "Genetics",
+          "status": 0
+        },
+        {
+          "id": 32,
+          "label": "History",
+          "status": 0
+        },
+        {
+          "id": 83,
+          "label": "Home Science",
+          "status": 0
+        },
+        {
+          "id": 31,
+          "label": "Hotel Management",
+          "status": 0
+        },
+        {
+          "id": 33,
+          "label": "HR/Industrial Relations",
+          "status": 0
+        },
+        {
+          "id": 34,
+          "label": "Immunology",
+          "status": 0
+        },
+        {
+          "id": 36,
+          "label": "Instrumentation",
+          "status": 0
+        },
+        {
+          "id": 35,
+          "label": "International Business",
+          "status": 0
+        },
+        {
+          "id": 37,
+          "label": "Journalism",
+          "status": 0
+        },
+        {
+          "id": 38,
+          "label": "Law",
+          "status": 0
+        },
+        {
+          "id": 81,
+          "label": "Linguistics",
+          "status": 0
+        },
+        {
+          "id": 39,
+          "label": "Literature",
+          "status": 0
+        },
+        {
+          "id": 40,
+          "label": "Marine",
+          "status": 0
+        },
+        {
+          "id": 41,
+          "label": "Marketing",
+          "status": 0
+        },
+        {
+          "id": 42,
+          "label": "Maths",
+          "status": 0
+        },
+        {
+          "id": 43,
+          "label": "Mechanical",
+          "status": 0
+        },
+        {
+          "id": 44,
+          "label": "Medicine",
+          "status": 0
+        },
+        {
+          "id": 45,
+          "label": "Metallurgy",
+          "status": 0
+        },
+        {
+          "id": 46,
+          "label": "Microbiology",
+          "status": 0
+        },
+        {
+          "id": 47,
+          "label": "Mineral",
+          "status": 0
+        },
+        {
+          "id": 48,
+          "label": "Mining",
+          "status": 0
+        },
+        {
+          "id": 86,
+          "label": "Music",
+          "status": 0
+        },
+        {
+          "id": 49,
+          "label": "Neonatal",
+          "status": 0
+        },
+        {
+          "id": 50,
+          "label": "Nuclear",
+          "status": 0
+        },
+        {
+          "id": 80,
+          "label": "Nursing",
+          "status": 0
+        },
+        {
+          "id": 51,
+          "label": "Obstetrics",
+          "status": 0
+        },
+        {
+          "id": 52,
+          "label": "Paint/Oil",
+          "status": 0
+        },
+        {
+          "id": 53,
+          "label": "Pathology",
+          "status": 0
+        },
+        {
+          "id": 55,
+          "label": "Pediatrics",
+          "status": 0
+        },
+        {
+          "id": 54,
+          "label": "Petroleum",
+          "status": 0
+        },
+        {
+          "id": 56,
+          "label": "Pharmacy",
+          "status": 0
+        },
+        {
+          "id": 88,
+          "label": "Philosophy",
+          "status": 0
+        },
+        {
+          "id": 90,
+          "label": "Physical Education",
+          "status": 0
+        },
+        {
+          "id": 57,
+          "label": "Physics",
+          "status": 0
+        },
+        {
+          "id": 58,
+          "label": "Plastics",
+          "status": 0
+        },
+        {
+          "id": 82,
+          "label": "Political Science",
+          "status": 0
+        },
+        {
+          "id": 59,
+          "label": "Production/Industrial",
+          "status": 0
+        },
+        {
+          "id": 60,
+          "label": "Psychiatry",
+          "status": 0
+        },
+        {
+          "id": 61,
+          "label": "Psychology",
+          "status": 0
+        },
+        {
+          "id": 62,
+          "label": "Radiology",
+          "status": 0
+        },
+        {
+          "id": 63,
+          "label": "Rheumatology",
+          "status": 0
+        },
+        {
+          "id": 64,
+          "label": "Sanskrit",
+          "status": 0
+        },
+        {
+          "id": 65,
+          "label": "Sociology",
+          "status": 0
+        },
+        {
+          "id": 84,
+          "label": "Special Education",
+          "status": 0
+        },
+        {
+          "id": 66,
+          "label": "Statistics",
+          "status": 0
+        },
+        {
+          "id": 67,
+          "label": "Systems",
+          "status": 0
+        },
+        {
+          "id": 68,
+          "label": "Textile",
+          "status": 0
+        },
+        {
+          "id": 69,
+          "label": "Vocational Courses",
+          "status": 0
+        },
+        {
+          "id": 89,
+          "label": "Zoology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "MPHIL",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 1,
+          "label": "Advertising/Mass Communication",
+          "status": 0
+        },
+        {
+          "id": 2,
+          "label": "Agriculture",
+          "status": 0
+        },
+        {
+          "id": 3,
+          "label": "Anthropology",
+          "status": 0
+        },
+        {
+          "id": 4,
+          "label": "Architecture",
+          "status": 0
+        },
+        {
+          "id": 5,
+          "label": "Arts & Humanities",
+          "status": 0
+        },
+        {
+          "id": 93,
+          "label": "Astrophysics",
+          "status": 0
+        },
+        {
+          "id": 6,
+          "label": "Automobile",
+          "status": 0
+        },
+        {
+          "id": 7,
+          "label": "Aviation",
+          "status": 0
+        },
+        {
+          "id": 8,
+          "label": "Bio-Chemistry/Bio-Technology",
+          "status": 0
+        },
+        {
+          "id": 9,
+          "label": "Biomedical",
+          "status": 0
+        },
+        {
+          "id": 94,
+          "label": "Biophysics",
+          "status": 0
+        },
+        {
+          "id": 10,
+          "label": "Biotechnology",
+          "status": 0
+        },
+        {
+          "id": 88,
+          "label": "Botany",
+          "status": 0
+        },
+        {
+          "id": 11,
+          "label": "Ceramics",
+          "status": 0
+        },
+        {
+          "id": 12,
+          "label": "Chemical",
+          "status": 0
+        },
+        {
+          "id": 13,
+          "label": "Chemistry",
+          "status": 0
+        },
+        {
+          "id": 14,
+          "label": "Civil",
+          "status": 0
+        },
+        {
+          "id": 15,
+          "label": "Commerce",
+          "status": 0
+        },
+        {
+          "id": 16,
+          "label": "Communication",
+          "status": 0
+        },
+        {
+          "id": 17,
+          "label": "Computers",
+          "status": 0
+        },
+        {
+          "id": 18,
+          "label": "Dairy Technology",
+          "status": 0
+        },
+        {
+          "id": 19,
+          "label": "Dermatology",
+          "status": 0
+        },
+        {
+          "id": 20,
+          "label": "Economics",
+          "status": 0
+        },
+        {
+          "id": 86,
+          "label": "Education",
+          "status": 0
+        },
+        {
+          "id": 21,
+          "label": "Electrical",
+          "status": 0
+        },
+        {
+          "id": 22,
+          "label": "Electronics/Telecommunication",
+          "status": 0
+        },
+        {
+          "id": 23,
+          "label": "Energy",
+          "status": 0
+        },
+        {
+          "id": 24,
+          "label": "ENT",
+          "status": 0
+        },
+        {
+          "id": 25,
+          "label": "Environmental",
+          "status": 0
+        },
+        {
+          "id": 26,
+          "label": "Fashion Designing/Other Designing",
+          "status": 0
+        },
+        {
+          "id": 27,
+          "label": "Film",
+          "status": 0
+        },
+        {
+          "id": 28,
+          "label": "Finance",
+          "status": 0
+        },
+        {
+          "id": 29,
+          "label": "Fine Arts",
+          "status": 0
+        },
+        {
+          "id": 30,
+          "label": "Food Technology",
+          "status": 0
+        },
+        {
+          "id": 92,
+          "label": "Genetics",
+          "status": 0
+        },
+        {
+          "id": 32,
+          "label": "History",
+          "status": 0
+        },
+        {
+          "id": 84,
+          "label": "Home Science",
+          "status": 0
+        },
+        {
+          "id": 31,
+          "label": "Hotel Management",
+          "status": 0
+        },
+        {
+          "id": 33,
+          "label": "HR/Industrial Relations",
+          "status": 0
+        },
+        {
+          "id": 34,
+          "label": "Immunology",
+          "status": 0
+        },
+        {
+          "id": 36,
+          "label": "Instrumentation",
+          "status": 0
+        },
+        {
+          "id": 35,
+          "label": "International Business",
+          "status": 0
+        },
+        {
+          "id": 37,
+          "label": "Journalism",
+          "status": 0
+        },
+        {
+          "id": 38,
+          "label": "Law",
+          "status": 0
+        },
+        {
+          "id": 82,
+          "label": "Linguistics",
+          "status": 0
+        },
+        {
+          "id": 39,
+          "label": "Literature",
+          "status": 0
+        },
+        {
+          "id": 40,
+          "label": "Marine",
+          "status": 0
+        },
+        {
+          "id": 41,
+          "label": "Marketing",
+          "status": 0
+        },
+        {
+          "id": 42,
+          "label": "Maths",
+          "status": 0
+        },
+        {
+          "id": 43,
+          "label": "Mechanical",
+          "status": 0
+        },
+        {
+          "id": 44,
+          "label": "Medicine",
+          "status": 0
+        },
+        {
+          "id": 45,
+          "label": "Metallurgy",
+          "status": 0
+        },
+        {
+          "id": 46,
+          "label": "Microbiology",
+          "status": 0
+        },
+        {
+          "id": 47,
+          "label": "Mineral",
+          "status": 0
+        },
+        {
+          "id": 48,
+          "label": "Mining",
+          "status": 0
+        },
+        {
+          "id": 87,
+          "label": "Music",
+          "status": 0
+        },
+        {
+          "id": 49,
+          "label": "Neonatal",
+          "status": 0
+        },
+        {
+          "id": 50,
+          "label": "Nuclear",
+          "status": 0
+        },
+        {
+          "id": 81,
+          "label": "Nursing",
+          "status": 0
+        },
+        {
+          "id": 51,
+          "label": "Obstetrics",
+          "status": 0
+        },
+        {
+          "id": 52,
+          "label": "Paint/Oil",
+          "status": 0
+        },
+        {
+          "id": 53,
+          "label": "Pathology",
+          "status": 0
+        },
+        {
+          "id": 55,
+          "label": "Pediatrics",
+          "status": 0
+        },
+        {
+          "id": 54,
+          "label": "Petroleum",
+          "status": 0
+        },
+        {
+          "id": 56,
+          "label": "Pharmacy",
+          "status": 0
+        },
+        {
+          "id": 89,
+          "label": "Philosophy",
+          "status": 0
+        },
+        {
+          "id": 91,
+          "label": "Physical Education",
+          "status": 0
+        },
+        {
+          "id": 57,
+          "label": "Physics",
+          "status": 0
+        },
+        {
+          "id": 58,
+          "label": "Plastics",
+          "status": 0
+        },
+        {
+          "id": 83,
+          "label": "Political Science",
+          "status": 0
+        },
+        {
+          "id": 59,
+          "label": "Production/Industrial",
+          "status": 0
+        },
+        {
+          "id": 60,
+          "label": "Psychiatry",
+          "status": 0
+        },
+        {
+          "id": 61,
+          "label": "Psychology",
+          "status": 0
+        },
+        {
+          "id": 62,
+          "label": "Radiology",
+          "status": 0
+        },
+        {
+          "id": 63,
+          "label": "Rheumatology",
+          "status": 0
+        },
+        {
+          "id": 64,
+          "label": "Sanskrit",
+          "status": 0
+        },
+        {
+          "id": 65,
+          "label": "Sociology",
+          "status": 0
+        },
+        {
+          "id": 85,
+          "label": "Special Education",
+          "status": 0
+        },
+        {
+          "id": 66,
+          "label": "Statistics",
+          "status": 0
+        },
+        {
+          "id": 67,
+          "label": "Systems",
+          "status": 0
+        },
+        {
+          "id": 68,
+          "label": "Textile",
+          "status": 0
+        },
+        {
+          "id": 69,
+          "label": "Vocational Courses",
+          "status": 0
+        },
+        {
+          "id": 90,
+          "label": "Zoology",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "DrNB",
+      "category": "Degree",
+      "specializations": [
+        {
+          "id": 188,
+          "label": "Cardiology",
+          "status": 0
+        },
+        {
+          "id": 190,
+          "label": "Neurology",
+          "status": 0
+        },
+        {
+          "id": 192,
+          "label": "Nephrology",
+          "status": 0
+        },
+        {
+          "id": 194,
+          "label": "Endocrinology",
+          "status": 0
+        },
+        {
+          "id": 196,
+          "label": "Medical Oncology",
+          "status": 0
+        },
+        {
+          "id": 198,
+          "label": "Hematology",
+          "status": 0
+        },
+        {
+          "id": 200,
+          "label": "Neuro Surgery",
+          "status": 0
+        },
+        {
+          "id": 202,
+          "label": "Pediatric Surgery",
+          "status": 0
+        },
+        {
+          "id": 204,
+          "label": "Cardio Thoracic Surgery",
+          "status": 0
+        },
+        {
+          "id": 206,
+          "label": "Surgical Gastroenterology",
+          "status": 0
+        },
+        {
+          "id": 208,
+          "label": "Surgical Oncology",
+          "status": 0
+        },
+        {
+          "id": 210,
+          "label": "Peripheral Vascular Surgery",
+          "status": 0
+        }
+      ]
+    }
+  ]
+}

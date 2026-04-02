@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  naukri-scraper:
+    build: .
+    container_name: naukri-scraper-api
+    ports:
+      - "8004:8004"
+    volumes:
+      - .:/app
+      - /app/myenv
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

@@ -1,0 +1,302 @@
+{
+  "base_url": "https://www.hirist.tech",
+  "locations": {
+    "bangalore": {
+      "name": "Bangalore",
+      "url": "/it-jobs-in-bangalore",
+      "enabled": true
+    },
+    "hyderabad": {
+      "name": "Hyderabad",
+      "url": "/it-jobs-in-hyderabad",
+      "enabled": true
+    },
+    "chennai": {
+      "name": "Chennai",
+      "url": "/it-jobs-in-chennai",
+      "enabled": true
+    },
+    "mumbai": {
+      "name": "Mumbai",
+      "url": "/it-jobs-in-mumbai",
+      "enabled": true
+    },
+    "delhi_ncr": {
+      "name": "Delhi/NCR",
+      "url": "/it-jobs-in-delhi-ncr",
+      "enabled": false
+    },
+    "noida": {
+      "name": "Noida",
+      "url": "/it-jobs-in-noida",
+      "enabled": false
+    },
+    "gurgaon": {
+      "name": "Gurgaon/Gurugram",
+      "url": "/it-jobs-in-gurgaon-gurugram",
+      "enabled": false
+    },
+    "pune": {
+      "name": "Pune",
+      "url": "/it-jobs-in-pune",
+      "enabled": false
+    },
+    "coimbatore": {
+      "name": "Coimbatore",
+      "url": "/it-jobs-in-coimbatore",
+      "enabled": false
+    },
+    "kolkata": {
+      "name": "Kolkata",
+      "url": "/it-jobs-in-kolkata",
+      "enabled": false
+    },
+    "indore": {
+      "name": "Indore",
+      "url": "/it-jobs-in-indore",
+      "enabled": false
+    },
+    "jaipur": {
+      "name": "Jaipur",
+      "url": "/it-jobs-in-jaipur",
+      "enabled": false
+    },
+    "chandigarh": {
+      "name": "Chandigarh",
+      "url": "/it-jobs-in-chandigarh",
+      "enabled": false
+    }
+  },
+  "categories": {
+    "data_analytics_bi": {
+      "name": "Data Analytics & BI",
+      "url": "/c/data-analytics-bi-jobs",
+      "ref": "homepagecat",
+      "category_id": 7,
+      "enabled": true
+    },
+    "mobile_applications": {
+      "name": "Mobile Applications",
+      "url": "/c/mobile-applications-jobs",
+      "ref": "homepagecat",
+      "category_id": 5,
+      "enabled": true
+    },
+    "devops_sre": {
+      "name": "DevOps/SRE",
+      "url": "/c/devops-sre-jobs",
+      "ref": "homepagecat",
+      "category_id": 8,
+      "enabled": true
+    },
+    "frontend_development": {
+      "name": "Frontend Development",
+      "url": "/c/frontend-development-jobs",
+      "ref": "homepagecat",
+      "category_id": 2,
+      "enabled": true
+    },
+    "backend_development": {
+      "name": "Backend Development",
+      "url": "/c/backend-development-jobs",
+      "ref": "homepagecat",
+      "category_id": 1,
+      "enabled": true
+    },
+    "emerging_technologies": {
+      "name": "Emerging Technologies",
+      "url": "/c/emerging-technologies-jobs",
+      "ref": "homepagecat",
+      "category_id": 9,
+      "enabled": true
+    },
+    "ui_design": {
+      "name": "UI & Design",
+      "url": "/c/ui-design-jobs",
+      "ref": "homepagecat",
+      "category_id": 10,
+      "enabled": true
+    },
+    "quality_assurance": {
+      "name": "Quality Assurance",
+      "url": "/c/quality-assurance-jobs",
+      "ref": "homepagecat",
+      "category_id": 11,
+      "enabled": true
+    },
+    "product_management": {
+      "name": "Product Management",
+      "url": "/c/product-management-jobs",
+      "ref": "homepagecat",
+      "category_id": 12,
+      "enabled": true
+    },
+    "platform_engineering": {
+      "name": "Platform Engineering/SAP/Oracle",
+      "url": "/c/platform-engineering-jobs",
+      "ref": "homepagecat",
+      "category_id": 6,
+      "enabled": true
+    },
+    "semiconductor_vlsi": {
+      "name": "Semiconductor/VLSI/EDA",
+      "url": "/c/semiconductor-vlsi-jobs",
+      "ref": "homepagecat",
+      "category_id": 4,
+      "enabled": true
+    },
+    "business_analysis": {
+      "name": "Business Analysis and Project Management",
+      "url": "/c/business-analysis-jobs",
+      "ref": "homepagecat",
+      "category_id": 13,
+      "enabled": true
+    },
+    "ai_ml": {
+      "name": "AI/ML",
+      "url": "/c/ai-ml-jobs",
+      "ref": "homepagecat",
+      "category_id": 14,
+      "enabled": true
+    },
+    "data_engineering": {
+      "name": "Data Engineering",
+      "url": "/c/data-engineering-jobs",
+      "ref": "homepagecat",
+      "category_id": 15,
+      "enabled": true
+    },
+    "full_stack": {
+      "name": "Full Stack",
+      "url": "/c/full-stack-jobs",
+      "ref": "homepagecat",
+      "category_id": 16,
+      "enabled": true
+    },
+    "cybersecurity": {
+      "name": "CyberSecurity",
+      "url": "/c/cybersecurity-jobs",
+      "ref": "homepagecat",
+      "category_id": 17,
+      "enabled": true
+    }
+  },
+  "domains": {
+    "product_companies": {
+      "name": "Product Companies",
+      "url": "/product-jobs",
+      "enabled": true
+    },
+    "ecommerce_companies": {
+      "name": "E-commerce Companies",
+      "url": "/ecommerce-jobs",
+      "enabled": true
+    },
+    "fintech_companies": {
+      "name": "Fin-tech Companies",
+      "url": "/fintech-jobs",
+      "enabled": true
+    }
+  },
+  "job_age_filters": [
+    {
+      "label": "All Postings",
+      "value": 0
+    },
+    {
+      "label": "< 3 Days",
+      "value": 3
+    },
+    {
+      "label": "Last Week",
+      "value": 7
+    },
+    {
+      "label": "Two Weeks",
+      "value": 15
+    },
+    {
+      "label": "Last Month",
+      "value": 30
+    }
+  ],
+  "experience_levels": [
+    {
+      "label": "Any Exp. Level",
+      "value": 1,
+      "minExp": 0,
+      "maxExp": 30
+    },
+    {
+      "label": "0 - 1 yrs",
+      "value": 2,
+      "minExp": 0,
+      "maxExp": 1
+    },
+    {
+      "label": "2 - 3 yrs",
+      "value": 3,
+      "minExp": 2,
+      "maxExp": 3
+    },
+    {
+      "label": "4 - 6 yrs",
+      "value": 4,
+      "minExp": 4,
+      "maxExp": 6
+    },
+    {
+      "label": "7 - 10 yrs",
+      "value": 5,
+      "minExp": 7,
+      "maxExp": 10
+    },
+    {
+      "label": "11 - 15 yrs",
+      "value": 6,
+      "minExp": 11,
+      "maxExp": 15
+    },
+    {
+      "label": "16 - 20 yrs",
+      "value": 7,
+      "minExp": 16,
+      "maxExp": 20
+    },
+    {
+      "label": "21 - 25 yrs",
+      "value": 8,
+      "minExp": 21,
+      "maxExp": 25
+    },
+    {
+      "label": "26+ yrs",
+      "value": 9,
+      "minExp": 26,
+      "maxExp": 30
+    }
+  ],
+  "sort_options": [
+    {
+      "label": "Date",
+      "value": "date"
+    },
+    {
+      "label": "Relevance",
+      "value": "relevance"
+    }
+  ],
+  "enabled_locations": [
+    "bangalore",
+    "hyderabad",
+    "chennai",
+    "mumbai"
+  ],
+  "scraping": {
+    "max_pages_per_category": 50,
+    "request_delay": 1.5,
+    "concurrent_workers": 3,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "timeout": 30
+  }
+}
