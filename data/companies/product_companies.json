@@ -1,0 +1,806 @@
+{
+  "metadata": {
+    "category_id": 105,
+    "category_key": "product",
+    "category_title": "Product-based companies",
+    "total_groups": 248,
+    "scraped_at": "2026-04-02T18:45:36.089119+00:00"
+  },
+  "companies": [
+    {
+      "groupId": 6252957,
+      "groupName": "BRND.ME",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/6252957.gif",
+      "rating": 3.7,
+      "reviewsCount": 200,
+      "hasLiveJob": true,
+      "tags": {
+        "additionalTag": [
+          "Unicorn"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2021"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/brnd-me-overview-6252957?tab=jobs",
+      "website": "https://brndme.co.in/",
+      "description": "<p>BRND.ME owns and scales customer-driven businesses, using smart operations and data insights to fuel growth. We combine technology and creativity to build strong brands in Health, Wellness &amp; Lifestyle that deliver value and exceptional customer experiences.</p>",
+      "commonCompanyName": "Brnd.Me",
+      "companyType": null,
+      "founded": "2021",
+      "companySize": "11-50",
+      "followCount": "3018",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/mensa-brands-reviews"
+    },
+    {
+      "groupId": 4659781,
+      "groupName": "ByteDance",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/4659781.gif",
+      "rating": 4.0,
+      "reviewsCount": 452,
+      "hasLiveJob": true,
+      "tags": {
+        "topCompany": [
+          "Work-Life Balance",
+          "Salary & Benefits",
+          "Culture",
+          "TOP",
+          "Highly Rated by Women"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2C"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "Internaltag_TeamTopTier_PremiumCompanyList"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "10001-50000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2012"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/bytedance-overview-4659781?tab=jobs",
+      "website": "https://www.bytedance.com/en/",
+      "description": "ByteDance is a technology company operating a range of content platforms that inform, educate, entertain, and inspire people across languages, cultures, and geographies.<br><br>Dedicated to building global platforms of creation and interaction, ByteDance now has a portfolio of applications available in over 150 markets and 75 languages. For example, TikTok, Helo, Vigo Video, Douyin, and Huoshan. ByteDance's platforms aim to help users explore and discover the world's creativity, knowledge, and moments that matter in everyday life while empowering everyone to be a creator directly from their smartphones. We are committed to building a safe, healthy, and positive online environment for all our users.<br><br>With products available in over 150 markets, we have offices in 126 cities, including Beijing, Shanghai, Los Angeles, New York, London, Paris, Berlin, Dubai, Mumbai, Singapore, Jakarta, Seoul, and Tokyo. As of November 2019, ByteDance has over 60,000 employees and 15 research and development centers around the globe.",
+      "commonCompanyName": "ByteDance",
+      "companyType": "Private",
+      "founded": "2012",
+      "companySize": "10001-50000",
+      "followCount": "1166",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/bytedance-india-technology-private-limited-reviews"
+    },
+    {
+      "groupId": 2362880,
+      "groupName": "The Luxury Closet",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/2362880.gif",
+      "rating": 2.9,
+      "reviewsCount": 18,
+      "hasLiveJob": true,
+      "tags": {
+        "additionalTag": [
+          "E-commerce"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2011"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/the-luxury-closet-overview-2362880?tab=jobs",
+      "website": "https://theluxurycloset.com/",
+      "description": "The Luxury Closet is GCC's leading Dubai-based luxury marketplace to buy and sell authentic designer items like handbags, clothes, watches, and jewelry. We feature top tier luxury brands like Louis Vuitton, Chanel, Cartier, and Rolex which never go on sale at discounts up to 70% off. The Luxury Closet is paving its way to disrupt the world of luxury retail. Bain &Co estimates that there is $500 Billion worth of re-sellable luxury items in consumer's closets, and nonetheless, each year consumers buy nearly $300B more of them. We are backed by investors like Middle East Venture Partners, Wamda Capital, Two Four 54 - Abu Dhabi, and Dubai Silicon Oasis Authority who are helping us create an amazing company.",
+      "commonCompanyName": "The Luxury Closet",
+      "companyType": "Private",
+      "founded": "2011",
+      "companySize": "11-50",
+      "followCount": "665",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/the-luxury-closet-reviews"
+    },
+    {
+      "groupId": 2367296,
+      "groupName": "Whatfix",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/2367296.gif",
+      "rating": 3.2,
+      "reviewsCount": 109,
+      "hasLiveJob": true,
+      "tags": {
+        "additionalTag": [
+          "Soonicorn"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2B",
+          "SaaS"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "hq": [
+          "United States"
+        ],
+        "employeesCount": [
+          "201-500 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2013"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/whatfix-overview-2367296?tab=jobs",
+      "website": "http://www.whatfix.com",
+      "description": "Whatfix is a data-driven digital adoption platform (DAP) that enables organizations and users to maximize the benefits of software. Whatfix acts as an interactive overlay on top of any application to guide users with real-time guidance, self-help support, and user feedback. With product analytics and AI, Whatfix enables scalable success with technology, maximizing productivity, and leveraging data-driven insights for better decision-making. At Whatfix, we&rsquo;re on a mission to empower users to unlock the true potential of software applications. We make this possible through the vision of userization. Whatfix has seven global offices in the US, India, UK, Germany, Singapore, and Australia, and works with Fortune 500 companies around the world. Whatfix has raised $140 million to date, and is backed by marquee investors including Softbank Vision Fund 2, Sequoia Capital India, and Cisco Investments. For more information, visit www.whatfix.com",
+      "commonCompanyName": "Whatfix",
+      "companyType": "Private",
+      "founded": "2013",
+      "companySize": "201-500",
+      "followCount": "4072",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/whatfix-reviews"
+    },
+    {
+      "groupId": 10198334,
+      "groupName": "Krazy Bee Services",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/10198334.gif",
+      "rating": 3.5,
+      "reviewsCount": 691,
+      "hasLiveJob": true,
+      "tags": {
+        "additionalTag": [
+          "Soonicorn"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2016"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/krazy-bee-services-overview-10198334?tab=jobs",
+      "website": "https://www.kbnbfc.in/",
+      "description": "<p>KrazyBee Services Limited (formerly known as KrazyBee Services Private Limited) is a Non-Deposit taking Non-Banking Financial Institution (NBFC) registered with the Reserve Bank of India. KrazyBee was founded by a group of experienced entrepreneurs and finance professionals with the aim of tackling some of India’s most pressing&nbsp;challenges in the lending space by offering a unique proposition through innovative new-generation technology and the availability of credit. With a vision to be the primary choice of credit for the borrowers in India, KrazyBee operates 24x7 and has tied up with the financial technology platform to cater to the various needs of the borrowers. With the strength of continuous innovation and raising the benchmark through the years, KrazyBee has provided credit to more than 90 Lakhs satisfied borrowers with the disbursement of more than ₹35,000 Crores. With its base in Bengaluru, KrazyBee continues its journey of penetrating the Indian market with revolutionary ideas and a cavalcade of highly motivated and skilled employees.</p>",
+      "commonCompanyName": "KrazyBee",
+      "companyType": "Private",
+      "founded": "2016",
+      "companySize": "501-1000",
+      "followCount": "11558",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/kreditbee-reviews"
+    },
+    {
+      "groupId": 4613571,
+      "groupName": "Nopaperforms Solutions",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/4613571.gif",
+      "rating": 3.3,
+      "reviewsCount": 188,
+      "hasLiveJob": true,
+      "tags": {
+        "additionalTag": [
+          "Minicorn"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2B",
+          "SaaS"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "201-500 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2017"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/nopaperforms-solutions-overview-4613571?tab=jobs",
+      "website": "https://www.meritto.com",
+      "description": "A defacto choice for educational organizations looking to grow their enrollments, we at Meritto (Formerly NoPaperForms) make Sales, Marketing, Admission, Finance, and Operation teams more productive with our powerful yet easy-to-use solutions. While each of our purpose-built products whether Enrollment Cloud, Education CRM, Application Platform, Education Chatbot, or Payment Cloud is powerful on its own, the real impact is when you enroll as one.&nbsp;<br /><br />Everybody from EdTech Companies, Coaching &amp; Training Institutes, Study Abroad Consultants, &nbsp;K12 Schools, Play &amp; Pre-Schools to Higher Education Institutions, love us for what we do. The reason? It&rsquo;s how we purpose-build to keep them enrolling with insights gained from serving hundreds of educational organizations. Whatever the challenge is, it&rsquo;s likely we already have a solution for it.",
+      "commonCompanyName": "Meritto ",
+      "companyType": "Private",
+      "founded": "2017",
+      "companySize": "201-500",
+      "followCount": "3838",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/meritto-reviews"
+    },
+    {
+      "groupId": 1396190,
+      "groupName": "Tradeindia",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/1396190.gif",
+      "rating": 3.4,
+      "reviewsCount": 1005,
+      "hasLiveJob": true,
+      "tags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "hq": [
+          "India"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1996"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/tradeindia-overview-1396190?tab=jobs",
+      "website": "https://www.tradeindia.com/",
+      "description": "<p>TradeIndia (Infocom Network Pvt. Ltd.) is one of India's largest B2B Marketplaces with over 11 million registered users, offering domestic and overseas buyers &amp; sellers a reliable platform to identify trustworthy business partners. Tradeindia.com delivers comprehensive business solutions to the Domestic and Global Business Community through a wide array of online services, facilitation of trade promotional events. It is assisting manufacturers, suppliers, wholesalers, exporters and other business in growing their business with us. 80,000+ Product Categories | 4.1 million+ Sellers &amp; 5.6 million+ Buyers | 120 Million+ Inquiries Every Year.</p>",
+      "commonCompanyName": "TradeIndia (Infocom Network Private Limited)",
+      "companyType": "Private",
+      "founded": "1996",
+      "companySize": "1001-5000",
+      "followCount": "10209",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/tradeindia-dot-com-reviews"
+    },
+    {
+      "groupId": 33324,
+      "groupName": "AstroVed",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/33324.gif",
+      "rating": 3.3,
+      "reviewsCount": 37,
+      "hasLiveJob": true,
+      "tags": {
+        "additionalTag": [
+          "E-commerce"
+        ],
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2C"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2003"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/astroved-overview-33324?tab=jobs",
+      "website": "https://www.astroved.com/",
+      "description": "<p>Astroved is a fast-growing consumer internet company focused on bringing Vedic Astrological content and services to consumers worldwide. We incorporate ancient wisdom into modern applications to improve our customers' lives. Offerings include a wide range of predictive services in health, wealth/finance, career, relationship, and other life matters, as well as a full array of traditional remedial services. We aim to transform our members' lives by developing top-tier, scientifically validated astrology and Vedic-based services and applications to address the problems one struggles with. The key to this is establishing research and development initiatives and building B2B partnerships and alliances with synergistic institutions. Founded in 2001 by visionary founder Dr. Baskaran Pillai, Astroved has a strong team with domain expertise in the astrology arena, a talented technical staff, and a management presence in both the U.S. and India. With loyal customers in the U.S., Europe, Asia, and India, Astroved has already attained a global market presence. Astroved has an active list of over 200,000 customers worldwide and access to over 3M engaged consumers through Dr. Pillai's presence on YouTube and other media. Unlike many internet-based astrology companies, Astroved is already profitable and generating cash. Poised for the next phase of growth.</p>",
+      "commonCompanyName": "Astroved.com",
+      "companyType": "Private",
+      "founded": "2003",
+      "companySize": "51-200",
+      "followCount": "4569",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/astroved-dot-com-reviews"
+    },
+    {
+      "groupId": 5118912,
+      "groupName": "Amura Health",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/5118912.gif",
+      "rating": 2.6,
+      "reviewsCount": 26,
+      "hasLiveJob": true,
+      "tags": {
+        "businessSize": [
+          "Startup"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/amura-health-overview-5118912?tab=jobs",
+      "website": "https://amura.ai/",
+      "description": "<p>Amura Health is at the forefront of digital healthcare, pioneering a groundbreaking online hospital dedicated to addressing chronic diseases and anti-aging concerns. The team comprises original-thinking and passionate doctors, harnessing every available science to shape a new and powerful practice of medicine. The company goes beyond mere consultation and treatment; it assumes absolute ownership of the health of individuals who enroll, maintaining continuous contact to assist them in achieving optimal health and a better quality of life. The mission is to facilitate good health by seamlessly merging healthcare with the digital space.</p>",
+      "commonCompanyName": "Amura Health",
+      "companyType": null,
+      "founded": null,
+      "companySize": null,
+      "followCount": "378",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/amura-health-reviews"
+    },
+    {
+      "groupId": 1553176,
+      "groupName": "Ninjacart",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/1553176.gif",
+      "rating": 3.8,
+      "reviewsCount": 1975,
+      "hasLiveJob": true,
+      "tags": {
+        "topCompany": [
+          "Highly Rated by Women"
+        ],
+        "additionalTag": [
+          "Soonicorn"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2015"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/ninjacart-overview-1553176?tab=jobs",
+      "website": "https://www.ninjacart.in",
+      "description": "By harnessing technology, innovation, and ideas, we are building commerce, finance, and fulfilment solutions that help build better lives for agri citizens.<br /><br />Our role in the agri ecosystem is not to replace, but to uplift its farmers, traders, and retailers, and ultimately, the end consumer. By leveraging our strengths and resources, we innovate for new product categories and customer segments and also solve complex supply chain problems in the soil to sales journey.&nbsp;<br /><br />So far, we have built products that cater to each segment and their unique needs &mdash; Ninjacart for retailers, Ninja Mandi for traders, Ninja Global for importers and exporters, Ninja Kirana for retailers, and Ninja Kisaan for farmers.<br /><br />We are committed to our ultimate mission to build the most trusted, efficient and inclusive AgriTrade Network.<br /><br />Since Ninjacart&rsquo;s inception in 2015, we have garnered support from visionaries and leaders across the globe who have put their faith in our vision. Our investors include Accel US, Syngenta Ventures, Neoplux, HR Capital, Trifecta Capital, Jo Hirao, Founder of ZIGExN, Accel India, Nandan Nilekani, Mistletoe, Qualcomm Ventures, Tiger Global, Flipkart, and Walmart.",
+      "commonCompanyName": "Ninjacart",
+      "companyType": "Private",
+      "founded": "2015",
+      "companySize": "1001-5000",
+      "followCount": "28875",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/ninjacart-reviews"
+    },
+    {
+      "groupId": 4688375,
+      "groupName": "Eshopbox Ecommerce",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/4688375.gif",
+      "rating": 2.9,
+      "reviewsCount": 177,
+      "hasLiveJob": true,
+      "tags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B",
+          "SaaS"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "201-500 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2012"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/eshopbox-ecommerce-overview-4688375?tab=jobs",
+      "website": "http://www.eshopbox.com",
+      "description": "<p>Eshopbox is a tech enabled 3PL (third party logistics). Eshopbox unlocks ecommerce for companies by managing the entire operationslifecycle: Sell, Fulfil &amp; Reconcile. Using Eshopbox, companies can: - Store their inventory in Eshopbox fulfilment centres (FCs) - Sell their products on multiple sales channels (online marketplaces like Amazon, Flipkart and their own website) - Get their orders processed within a defined SLA - Reconcile payments against the sales Eshopbox combines infrastructure and dedicated experts to give brands: accountability, peace of mind and control over eCommerce journey.</p>",
+      "commonCompanyName": "Eshopbox Ecommerce",
+      "companyType": "Private",
+      "founded": "2012",
+      "companySize": "201-500",
+      "followCount": "2225",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/eshopbox-ecommerce-reviews"
+    },
+    {
+      "groupId": 11319608,
+      "groupName": "Aviatrix Systems",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/11319608.gif",
+      "rating": 3.0,
+      "reviewsCount": 4,
+      "hasLiveJob": true,
+      "tags": {
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "foundingYear": [
+          "Founded: 2014"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/aviatrix-systems-overview-11319608?tab=jobs",
+      "website": "https://aviatrix.com/",
+      "description": "<p><strong>Making cloud networking simple</strong></p><span><br></span><p>Aviatrix is the cloud networking expert. We’re on a mission to simplify cloud networking so companies stay agile. Trusted by more than 500 of the world’s leading enterprises, our cloud networking platform creates the visibility, security, and control needed to adapt with ease and move ahead at speed. Combined with the Aviatrix Certified Engineer (ACE) Program, the industry’s leading multicloud networking and security certification, Aviatrix empowers the cloud networking community to stay at the forefront of digital transformation</p>",
+      "commonCompanyName": "Aviatrix",
+      "companyType": null,
+      "founded": "2014",
+      "companySize": null,
+      "followCount": "1041",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/aviatrix-reviews"
+    },
+    {
+      "groupId": 4332026,
+      "groupName": "Ondoor Concepts",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/4332026.gif",
+      "rating": 3.6,
+      "reviewsCount": 66,
+      "hasLiveJob": true,
+      "tags": {
+        "additionalTag": [
+          "E-commerce"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2C"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2014"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/ondoor-concepts-overview-4332026?tab=jobs",
+      "website": "",
+      "description": "Ondoor Concepts Private Limited is an e-commerce venture that provides food staples and household items at your doorstep. Ondoor is established with a motto - ‘Create value for our customers to build an ever-lasting relation’.",
+      "commonCompanyName": "Ondoor Concepts",
+      "companyType": "Private",
+      "founded": "2014",
+      "companySize": "11-50",
+      "followCount": "1334",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/ondoor-concepts-reviews"
+    },
+    {
+      "groupId": 4600543,
+      "groupName": "Traveltriangle",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/4600543.gif",
+      "rating": 3.4,
+      "reviewsCount": 232,
+      "hasLiveJob": true,
+      "tags": {
+        "topCompany": [
+          "TOP",
+          "Highly Rated by Women"
+        ],
+        "additionalTag": [
+          "Soonicorn"
+        ],
+        "natureofBusiness": [
+          "B2C",
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "Travel & Tour Operator / OTA"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2010"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/traveltriangle-overview-4600543?tab=jobs",
+      "website": "https://traveltriangle.com:443/",
+      "description": "Founded in 2011, TravelTriangle is India’s leading online holiday marketplace bringing both the travelers, and trusted & expert travel agents on a common platform. With the recent Series C funding of $12 Million from Nandan Nilekani and Sanjeev Aggarwal backed Fundamentum in early 2018, it is on its way of encompassing all the components of holiday eco-system through its highly innovative and technology-focused product. Besides, having already raised close to a cumulative funding of $20 Million from SAIF Partners, Bessemer Venture Partners and RB Investments put together, the company has already achieved operating profitability, and on track to become EBITDA profitable by next year.",
+      "commonCompanyName": "TravelTriangle",
+      "companyType": "Private",
+      "founded": "2010",
+      "companySize": "501-1000",
+      "followCount": "2708",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/travel-trianglecom-reviews"
+    },
+    {
+      "groupId": 2016162,
+      "groupName": "TATA 1 MG",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/2016162.gif",
+      "rating": 3.5,
+      "reviewsCount": 1612,
+      "hasLiveJob": true,
+      "tags": {
+        "topCompany": [
+          "TOP"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2C",
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "hq": [
+          "India"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2015"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/tata-1-mg-overview-2016162?tab=jobs",
+      "website": "https://1mg.com",
+      "description": "<p>Tata 1mg, India’s leading healthcare platform, is on a mission to provide a seamless healthcare experience by bringing care to health. We are trusted by millions of Indians for making healthcare accessible, understandable, and affordable. </p><span><br></span><p>Our services are designed to deliver a comprehensive healthcare experience. With medicine delivery available in more than 1,800 cities across India, we ensure that essential healthcare products reach consumers' doorsteps from licensed pharmacies. Our platform also allows users to book doctor consultations and diagnostic tests with ease. Our CAP-accredited labs offer hassle-free testing with convenient home collection services, ensuring a safe and smooth process. We aim to revolutionize the way Indian consumers access healthcare services by focusing on both convenience and affordability. </p>",
+      "commonCompanyName": "Tata 1mg",
+      "companyType": "Private",
+      "founded": "2015",
+      "companySize": "1001-5000",
+      "followCount": "85718",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/1mg-reviews"
+    },
+    {
+      "groupId": 10556092,
+      "groupName": "Tripta",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/10556092.gif",
+      "rating": 5.0,
+      "reviewsCount": 1,
+      "hasLiveJob": true,
+      "tags": {
+        "primaryIndustry": [
+          "Internet"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/tripta-overview-10556092?tab=jobs",
+      "website": "",
+      "description": "",
+      "commonCompanyName": "Tripta",
+      "companyType": null,
+      "founded": null,
+      "companySize": null,
+      "followCount": "558",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/tripta-reviews"
+    },
+    {
+      "groupId": 4614811,
+      "groupName": "Next Gen Paper Solutions",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/4614811.gif",
+      "rating": 3.0,
+      "reviewsCount": 76,
+      "hasLiveJob": true,
+      "tags": {
+        "natureofBusiness": [
+          "SaaS"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2010"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/next-gen-paper-solutions-overview-4614811?tab=jobs",
+      "website": "http://www.kleeto.in",
+      "description": "Kleeto is a cloud-based solution to enable storage and secure confidential/corporate physical documents and digital documents along with providing instant access whenever required. It is designed for individuals/corporates to manage document archival facility for warranty cards, medical records, insurance policies, educational testimonials, employee records and other such important inventory. Its feature called Import from Gmail and save audio video clips for effortless document management. The company also provides services for SMB and HR companies called kleeto-HR and kleeto-SMB.",
+      "commonCompanyName": "Kleeto",
+      "companyType": "Private",
+      "founded": "2010",
+      "companySize": "51-200",
+      "followCount": "4917",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/kleeto-reviews"
+    },
+    {
+      "groupId": 1027760,
+      "groupName": "OYO",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/1027760.gif",
+      "rating": 3.0,
+      "reviewsCount": 3885,
+      "hasLiveJob": true,
+      "tags": {
+        "topCompany": [
+          "TOP",
+          "Fortune India 500 (2021)",
+          "Fortune India 500",
+          "Fortune India 500 (2023)"
+        ],
+        "additionalTag": [
+          "Unicorn"
+        ],
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2C",
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies",
+          "Internaltag_TeamTopTier_PremiumCompanyList",
+          "3–4 Star / Business Hotel"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "10001-50000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2012"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/oyo-overview-1027760?tab=jobs",
+      "website": "https://www.oyorooms.com",
+      "description": "<p>Founded in India in 2013 by 18-year-old Ritesh Agarwal, OYO grew from 1 hotel to 23,000+ hotels, 1,000,000+ rooms and 125,000+ holiday homes. OYO is spread across 800 cities in 80 countries. Headquartered in Gurgaon, OYO is the fastest-growing and second-largest hotel chain in the world. Globally, we are known for transforming spaces into comfortable and stylish spaces with 70% - 85% occupancy rates. With cutting-edge technology and top industry leaders who love taking risks, we are investing in cloud kitchens, co-living, co-workspaces, student housing, extended stay residences, and grand hotel projects. If we are ambitious about disrupting the hospitality industry and seek a buzzing young work culture, OYO is the place for you!</p>",
+      "commonCompanyName": "Oyo Rooms",
+      "companyType": "Private",
+      "founded": "2012",
+      "companySize": "10001-50000",
+      "followCount": "262269",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/oyo-rooms-reviews"
+    },
+    {
+      "groupId": 11849003,
+      "groupName": "OZI Technologies",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/11849003.gif",
+      "rating": 1.6,
+      "reviewsCount": 4,
+      "hasLiveJob": true,
+      "tags": {
+        "businessSize": [
+          "Startup"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2025"
+        ]
+      },
+      "jobsURL": "https://www.naukri.com/ozi-technologies-overview-11849003?tab=jobs",
+      "website": "http://ozi.in/",
+      "description": "<p>OZI is a fast-growing quick commerce startup, redefining how parents access baby essentials with unmatched speed and reliability. Our mission is to make parenting easier by ensuring that critical baby care products are delivered at lightning speed right when they’re needed the most.</p><span><br></span><p>Founded by industry leaders with experience across OYO, Ola, and other high-growth startups, OZI combines cutting-edge technology, efficient supply chains, and a customer-first approach to create a seamless shopping experience.</p><span><br></span><p>At OZI, we value ownership, innovation, and speed. We’re building a team of passionate problem-solvers who want to create real impact and scale with us as we shape the future of quick commerce in India.</p>",
+      "commonCompanyName": "OZI Technologies",
+      "companyType": null,
+      "founded": "2025",
+      "companySize": "11-50",
+      "followCount": "1680",
+      "ambitionBoxURL": "https://www.ambitionbox.com/reviews/ozi-technologies-reviews"
+    }
+  ],
+  "count": 19,
+  "last_page_scraped": 1
+}

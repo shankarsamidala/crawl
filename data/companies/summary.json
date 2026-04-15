@@ -1,0 +1,30 @@
+{
+  "scraped_at": "2026-04-02T17:56:21.929649+00:00",
+  "categories": {
+    "mnc": {
+      "count": 2291,
+      "file": "data/companies/mnc_companies.json"
+    },
+    "startups": {
+      "count": 97,
+      "file": "data/companies/startups_companies.json"
+    },
+    "fortune_500": {
+      "count": 419,
+      "file": "data/companies/fortune_500_companies.json"
+    },
+    "unicorns": {
+      "count": 679,
+      "file": "data/companies/unicorns_companies.json"
+    },
+    "product": {
+      "count": 19,
+      "file": "data/companies/product_companies.json"
+    },
+    "internet": {
+      "count": 759,
+      "file": "data/companies/internet_companies.json"
+    }
+  },
+  "total_companies": 4264
+}
