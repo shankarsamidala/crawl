@@ -115,28 +115,11 @@ class JobStub(BaseModel):
     job_url: str
 
 
-class SearchResponse(PagedResponse):
+class SearchResponse(BaseModel):
+    total_available: int
+    jobs_found: int
     keyword: str
     stubs: list[JobStub]
-
-    model_config = {
-        "example": {
-            "total_items": 1000,
-            "total_pages": 20,
-            "page": 1,
-            "page_size": 50,
-            "has_more": True,
-            "keyword": "Python Developer",
-            "stubs": [
-                {
-                    "job_id": "123456",
-                    "title": "Senior Python Developer",
-                    "company_name": "Tech Corp",
-                    "job_url": "https://example.com/job/123456"
-                }
-            ]
-        }
-    }
 
 
 class IngestPayload(BaseModel):

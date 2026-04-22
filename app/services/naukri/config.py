@@ -25,6 +25,7 @@ REQUEST_DELAY = settings.REQUEST_DELAY
 SEARCH_WORKERS = settings.SEARCH_WORKERS
 DETAIL_WORKERS = settings.DETAIL_WORKERS
 INGEST_URL = settings.INGEST_API_URL
+BATCH_SIZE = settings.BATCH_SIZE
 
 ALL_ROLES = [
     "react js developer", "node js developer", "full stack developer",
@@ -40,4 +41,3 @@ ALL_ROLES = [
     "cybersecurity analyst", "salesforce developer", "sap consultant",
     "blockchain developer",
 ]
-

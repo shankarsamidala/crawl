@@ -1,48 +1,38 @@
 """
-Structured logging configuration with JSON format
+Logging configuration — Rich-powered pretty output for the console.
 """
 
-import json
 import logging
-import sys
-from logging.config import DictConfig
-from pythonjsonlogger import jsonlogger
+
+from rich.logging import RichHandler
+
+from app.core.log_ui import console
 
 
 def setup_logging(level: str = "INFO") -> None:
-    """
-    Configure structured JSON logging.
-    
-    Args:
-        level: Logging level (DEBUG, INFO, WARNING, ERROR, CRITICAL)
-    """
-    # Remove default handlers
+    """Route stdlib logging through a RichHandler."""
     for handler in logging.root.handlers[:]:
         logging.root.removeHandler(handler)
-    
-    # Create JSON formatter
-    formatter = jsonlogger.JsonFormatter(
-        fmt='%(asctime)s %(name)s %(levelname)s %(message)s',
-        timestamp=True
+
+    handler = RichHandler(
+        console=console,
+        show_time=True,
+        show_level=True,
+        show_path=False,
+        rich_tracebacks=True,
+        markup=True,
+        log_time_format="[%H:%M:%S]",
     )
-    
-    # Stream handler (stdout)
-    stream_handler = logging.StreamHandler(sys.stdout)
-    stream_handler.setFormatter(formatter)
-    
-    # Configure root logger
+    handler.setFormatter(logging.Formatter("%(message)s"))
+
     logging.root.setLevel(level)
-    logging.root.addHandler(stream_handler)
+    logging.root.addHandler(handler)
+
+    # Tone down noisy libraries
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+    logging.getLogger("httpcore").setLevel(logging.WARNING)
+    logging.getLogger("urllib3").setLevel(logging.WARNING)
 
 
 def get_logger(name: str) -> logging.Logger:
-    """
-    Get a logger instance with the given name.
-    
-    Args:
-        name: Logger name (typically __name__)
-    
-    Returns:
-        Configured logger instance
-    """
     return logging.getLogger(name)

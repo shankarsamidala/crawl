@@ -83,7 +83,7 @@ class Settings(BaseSettings):
     )
     REQUEST_DELAY: float = Field(
         default=1.0,
-        ge=0.1,
+        ge=0.0,
         le=10.0,
         description="Delay between requests (seconds)"
     )
